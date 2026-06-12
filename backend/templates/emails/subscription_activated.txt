@@ -1,0 +1,94 @@
+═══════════════════════════════════════════════════════════════
+👑 PREMIUM SUBSCRIPTION ACTIVATED - INTERCHAINED
+═══════════════════════════════════════════════════════════════
+
+ELITE NODE OPERATOR STATUS
+
+Hello {{username}},
+
+Welcome to the {{tier_name}} tier! Your premium subscription has been 
+activated and is now live on your account.
+
+═══════════════════════════════════════════════════════════════
+📋 SUBSCRIPTION SUMMARY
+═══════════════════════════════════════════════════════════════
+
+Plan:           {{tier_name}}
+Status:         ⭐ ACTIVE
+Duration:       {{duration_days}} Days
+Valid Until:    {{expires_at}}
+
+═══════════════════════════════════════════════════════════════
+✨ YOUR VIP BENEFITS
+═══════════════════════════════════════════════════════════════
+
+🚀 ENHANCED IGP BOOST: +{{boost_percentage}}%
+   Earn {{boost_percentage}}% more points on every active node. Your 
+   earnings are automatically multiplied!
+
+💰 DAILY AIRDROPS: {{airdrop_amount}} ITC / Day
+   Claim your daily airdrop every 24 hours directly from your 
+   dashboard. Free cryptocurrency!
+
+🌐 EXTENDED NODE CAPACITY: Up to {{node_limit}} Nodes
+   Register and manage up to {{node_limit}} nodes simultaneously. 
+   Scale your operation!
+
+💎 REFERRAL BONUSES: 10% Extra
+   Earn 10% bonus on all new points earned by your referrals. 
+   Build your network!
+
+⚡ PRIORITY SUPPORT: Fast-Track
+   Get priority assistance from our support team. VIP treatment 
+   guaranteed!
+
+═══════════════════════════════════════════════════════════════
+🔗 GETTING STARTED: ADD YOUR NODES
+═══════════════════════════════════════════════════════════════
+
+Ready to start earning? Follow these simple steps to register 
+your Interchained nodes:
+
+1. NAVIGATE TO YOUR DASHBOARD
+   Visit: {{dashboard_url}}
+
+2. CLICK "ADD NODE"
+   Find the "Add Node" button in your dashboard
+
+3. ENTER NODE DETAILS
+   Provide your node's IP address and P2P port
+   Example: 192.168.1.100:7733
+
+4. ADD A LABEL
+   Give your node a memorable name (e.g., "Main Node", "US-East-1")
+
+5. START EARNING
+   Once verified, your node begins earning IGP points automatically 
+   every 30 seconds!
+
+💡 PRO TIP: Your nodes are monitored 24/7 via P2P health checks. 
+Keep them online to maximize your IGP earnings and qualify for 
+the uptime bonus (90%+ = extra boost)!
+
+═══════════════════════════════════════════════════════════════
+🚀 ACCESS YOUR DASHBOARD
+═══════════════════════════════════════════════════════════════
+
+{{dashboard_url}}
+
+═══════════════════════════════════════════════════════════════
+NEED HELP?
+═══════════════════════════════════════════════════════════════
+
+Have questions about your subscription, nodes, or earnings?
+Our premium support team is ready to assist you. Contact us anytime.
+
+═══════════════════════════════════════════════════════════════
+
+This email confirms your premium subscription activation.
+Keep this email for your records.
+
+© 2025 Interchained. All rights reserved.
+Bitcoin Fork • Professional Node Infrastructure
+
+═══════════════════════════════════════════════════════════════

@@ -1,0 +1,62 @@
+╔════════════════════════════════════════════════════════════════╗
+║                                                                ║
+║          INTERCHAINED NODE OPERATORS PROTOCOL                  ║
+║          Professional Blockchain Infrastructure                ║
+║                                                                ║
+╚════════════════════════════════════════════════════════════════╝
+
+🎉 SUBSCRIPTION ACTIVATED!
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Welcome to the elite tier of Interchained node operators!
+
+Your {{tier_name}} subscription has been successfully activated and is now live.
+
+📦 SUBSCRIPTION DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Tier:              {{tier_name}}
+Duration:          {{duration_days}} Days
+IGP Boost:         +{{boost_percentage}}%
+Node Limit:        {{node_limit}}
+Daily Airdrop:     {{airdrop_amount}} ITC
+
+
+💳 PAYMENT INFORMATION
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Order ID:          {{order_id}}
+Payment ID:        {{payment_id}}
+{{#invoice_id}}Invoice ID:        {{invoice_id}}
+{{/invoice_id}}Payment Status:    ✅ CONFIRMED
+Amount Paid:       {{amount_paid}} {{currency}}
+
+
+✨ YOUR PREMIUM BENEFITS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Enhanced IGP Earnings: {{boost_percentage}}% boost on all points
+✓ Daily Airdrops: Claim {{airdrop_amount}} ITC every 24 hours  
+✓ Referral Bonuses: Earn 10% on your referrals' new points
+✓ Priority Support: Fast-tracked assistance
+✓ Extended Capacity: Run up to {{node_limit}} nodes
+
+
+🚀 NEXT STEPS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Access your dashboard now: {{dashboard_url}}
+
+Start adding nodes, claiming daily airdrops, and maximizing your ITC earnings!
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Questions? We're here to help! Contact our support team anytime.
+
+This email confirms your subscription to the Interchained Node 
+Operators Protocol. Keep this email for your records.
+
+© 2025 Interchained. All rights reserved.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━

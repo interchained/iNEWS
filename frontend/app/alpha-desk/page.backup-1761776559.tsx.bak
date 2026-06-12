@@ -1,0 +1,631 @@
+'use client';
+
+import { useEffect, useState } from 'react';
+import Link from 'next/link';
+import { useNewsWebSocket } from './useNewsWebSocket';
+
+export default function NewsHomePage() {
+  const { btcData, ethData, bnbData, connected } = useNewsWebSocket();
+  const [currentTime, setCurrentTime] = useState(new Date());
+  const [tickerOffset, setTickerOffset] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(() => setCurrentTime(new Date()), 1000);
+    return () => clearInterval(timer);
+  }, []);
+
+  useEffect(() => {
+    const ticker = setInterval(() => {
+      setTickerOffset(prev => prev - 1);
+    }, 50);
+    return () => clearInterval(ticker);
+  }, []);
+
+  const formatTime = () => {
+    return currentTime.toLocaleTimeString('en-US', { 
+      hour: '2-digit', 
+      minute: '2-digit',
+      second: '2-digit',
+      hour12: false 
+    });
+  };
+
+  const formatDate = () => {
+    return currentTime.toLocaleDateString('en-US', { 
+      weekday: 'short',
+      month: 'short',
+      day: 'numeric',
+      year: 'numeric'
+    });
+  };
+
+  return (
+    <div style={{ minHeight: '100vh', background: 'linear-gradient(to bottom right, #0a0a0a, #1a0505, #0a0a0a)', color: 'white' }}>
+      
+      {/* BREAKING NEWS BANNER */}
+      <div style={{ 
+        background: 'linear-gradient(to right, #dc2626, #b91c1c)', 
+        borderBottom: '2px solid #fef08a',
+        boxShadow: '0 4px 20px rgba(220, 38, 38, 0.4)'
+      }}>
+        <div style={{ maxWidth: '1400px', margin: '0 auto', padding: '10px 20px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: '10px' }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '15px' }}>
+            <div style={{ 
+              background: 'white', 
+              color: '#dc2626', 
+              padding: '5px 12px', 
+              fontWeight: '900', 
+              fontSize: '11px', 
+              letterSpacing: '1px',
+              borderRadius: '3px',
+              boxShadow: '0 0 15px rgba(255,255,255,0.5)',
+              animation: 'pulse 2s infinite'
+            }}>
+              ● LIVE
+            </div>
+            <div style={{ fontWeight: '700', fontSize: '14px', letterSpacing: '0.3px' }}>
+              BREAKING: Real-time crypto intelligence from <span style={{ color: '#fef08a', fontWeight: '900' }}>67+ EXCHANGES</span>
+            </div>
+          </div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '10px', fontSize: '11px', opacity: 0.9 }}>
+            <span>{formatDate()}</span>
+            <span style={{ opacity: 0.5 }}>|</span>
+            <span style={{ fontFamily: 'monospace', fontWeight: '700', color: '#fef08a' }}>{formatTime()} UTC</span>
+          </div>
+        </div>
+      </div>
+
+      {/* TOP NAVIGATION */}
+      <div style={{ 
+        background: 'rgba(0, 0, 0, 0.95)', 
+        borderBottom: '1px solid #2a2a2a',
+        backdropFilter: 'blur(20px)',
+        position: 'sticky',
+        top: 0,
+        zIndex: 50
+      }}>
+        <div style={{ maxWidth: '1400px', margin: '0 auto', padding: '0 20px' }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: '75px' }}>
+            
+            {/* Logo */}
+            <div style={{ display: 'flex', alignItems: 'center', gap: '20px' }}>
+              <div style={{ position: 'relative' }}>
+                <div style={{ fontSize: '36px', fontWeight: '900', letterSpacing: '-2px', color: 'white' }}>
+                  i<span style={{ color: '#dc2626' }}>NEWS</span>
+                </div>
+                <div style={{ 
+                  position: 'absolute', 
+                  top: '-5px', 
+                  right: '-35px', 
+                  background: '#84cc16', 
+                  color: 'black', 
+                  fontSize: '9px', 
+                  fontWeight: '900', 
+                  padding: '2px 6px', 
+                  borderRadius: '3px',
+                  animation: 'pulse 2s infinite'
+                }}>
+                  LIVE
+                </div>
+              </div>
+              <div style={{ height: '35px', width: '1px', background: '#2a2a2a' }}></div>
+              <div style={{ fontSize: '11px', color: '#6b7280', textTransform: 'uppercase', letterSpacing: '1.5px', fontWeight: '600' }}>
+                Market Intelligence Network
+              </div>
+            </div>
+
+            {/* Navigation */}
+            <nav style={{ display: 'flex', alignItems: 'center', gap: '35px' }}>
+              <Link href="/news" style={{ 
+                color: 'white', 
+                fontWeight: '700', 
+                fontSize: '14px',
+                borderBottom: '3px solid #dc2626',
+                paddingBottom: '4px',
+                textDecoration: 'none',
+                letterSpacing: '0.5px'
+              }}>
+                MARKETS
+              </Link>
+              <Link href="/news/btc" style={{ 
+                color: '#9ca3af', 
+                fontWeight: '600',
+                fontSize: '14px',
+                textDecoration: 'none',
+                transition: 'color 0.2s'
+              }}>
+                BITCOIN
+              </Link>
+              <Link href="/news/eth" style={{ 
+                color: '#9ca3af', 
+                fontWeight: '600',
+                fontSize: '14px',
+                textDecoration: 'none'
+              }}>
+                ETHEREUM
+              </Link>
+              <Link href="/news/bnb" style={{ 
+                color: '#9ca3af', 
+                fontWeight: '600',
+                fontSize: '14px',
+                textDecoration: 'none'
+              }}>
+                BNB
+              </Link>
+            </nav>
+
+            {/* Auth Buttons */}
+            <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+              <Link 
+                href="/news/auth/login"
+                style={{ 
+                  padding: '10px 20px', 
+                  color: 'white', 
+                  fontWeight: '700',
+                  fontSize: '13px',
+                  textDecoration: 'none',
+                  transition: 'color 0.2s'
+                }}
+              >
+                SIGN IN
+              </Link>
+              <Link 
+                href="/news/auth/register"
+                style={{ 
+                  padding: '12px 28px', 
+                  background: '#dc2626',
+                  color: 'white', 
+                  fontWeight: '900',
+                  fontSize: '13px',
+                  borderRadius: '6px',
+                  textDecoration: 'none',
+                  boxShadow: '0 4px 20px rgba(220, 38, 38, 0.4)',
+                  letterSpacing: '0.5px'
+                }}
+              >
+                REGISTER
+              </Link>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* LIVE MARKET TICKER */}
+      <div style={{ 
+        background: 'linear-gradient(to right, #111111, #000000)',
+        borderBottom: '1px solid #1f1f1f',
+        overflow: 'hidden',
+        position: 'relative'
+      }}>
+        <div style={{ 
+          display: 'flex', 
+          alignItems: 'center', 
+          gap: '40px',
+          padding: '12px 0',
+          transform: `translateX(${tickerOffset}px)`,
+          whiteSpace: 'nowrap'
+        }}>
+          {/* Repeat ticker items for infinite scroll effect */}
+          {[...Array(3)].map((_, i) => (
+            <div key={i} style={{ display: 'flex', alignItems: 'center', gap: '40px' }}>
+              {btcData && (
+                <>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '12px', paddingLeft: '20px' }}>
+                    <span style={{ fontSize: '11px', fontWeight: '800', color: '#6b7280', letterSpacing: '0.5px' }}>BTC/USDT</span>
+                    <span style={{ fontSize: '20px', fontWeight: '900', color: 'white' }}>
+                      ${btcData.vwap.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+                    </span>
+                    <span style={{ fontSize: '12px', color: '#84cc16', fontWeight: '700' }}>▲ +2.4%</span>
+                  </div>
+                  <div style={{ height: '15px', width: '1px', background: '#2a2a2a' }}></div>
+                </>
+              )}
+              
+              {ethData && (
+                <>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+                    <span style={{ fontSize: '11px', fontWeight: '800', color: '#6b7280', letterSpacing: '0.5px' }}>ETH/USDT</span>
+                    <span style={{ fontSize: '20px', fontWeight: '900', color: 'white' }}>
+                      ${ethData.vwap.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+                    </span>
+                    <span style={{ fontSize: '12px', color: '#84cc16', fontWeight: '700' }}>▲ +1.8%</span>
+                  </div>
+                  <div style={{ height: '15px', width: '1px', background: '#2a2a2a' }}></div>
+                </>
+              )}
+              
+              {bnbData && (
+                <>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
+                    <span style={{ fontSize: '11px', fontWeight: '800', color: '#6b7280', letterSpacing: '0.5px' }}>BNB/USDT</span>
+                    <span style={{ fontSize: '20px', fontWeight: '900', color: 'white' }}>
+                      ${bnbData.vwap.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+                    </span>
+                    <span style={{ fontSize: '12px', color: '#dc2626', fontWeight: '700' }}>▼ -0.5%</span>
+                  </div>
+                  <div style={{ height: '15px', width: '1px', background: '#2a2a2a' }}></div>
+                </>
+              )}
+              
+              <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                <div style={{ 
+                  width: '8px', 
+                  height: '8px', 
+                  borderRadius: '50%', 
+                  background: connected ? '#84cc16' : '#dc2626',
+                  animation: connected ? 'pulse 2s infinite' : 'none'
+                }}></div>
+                <span style={{ fontSize: '11px', color: '#6b7280', fontWeight: '600', letterSpacing: '0.5px' }}>
+                  {connected ? 'LIVE DATA' : 'CONNECTING...'}
+                </span>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+
+      {/* HERO SECTION */}
+      <div style={{ maxWidth: '1400px', margin: '0 auto', padding: '60px 20px' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: '2fr 1fr', gap: '30px' }}>
+          
+          {/* MAIN STORY */}
+          <div>
+            <div style={{ 
+              background: 'linear-gradient(135deg, #1a1a1a 0%, #000000 100%)',
+              border: '1px solid #2a2a2a',
+              borderRadius: '8px',
+              overflow: 'hidden',
+              boxShadow: '0 25px 50px rgba(0, 0, 0, 0.5)'
+            }}>
+              <div style={{ 
+                position: 'relative',
+                height: '450px',
+                background: 'linear-gradient(135deg, rgba(220, 38, 38, 0.15) 0%, rgba(0, 0, 0, 0.9) 100%)',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                borderBottom: '3px solid #dc2626'
+              }}>
+                <div style={{ textAlign: 'center', padding: '40px', maxWidth: '700px' }}>
+                  <div style={{ marginBottom: '25px' }}>
+                    <span style={{ 
+                      background: '#dc2626',
+                      color: 'white',
+                      fontSize: '11px',
+                      fontWeight: '900',
+                      padding: '8px 18px',
+                      borderRadius: '20px',
+                      letterSpacing: '1px',
+                      boxShadow: '0 0 30px rgba(220, 38, 38, 0.6)'
+                    }}>
+                      ⚡ BREAKING NEWS
+                    </span>
+                  </div>
+                  <h1 style={{ 
+                    fontSize: '56px', 
+                    fontWeight: '900', 
+                    lineHeight: '1.1', 
+                    marginBottom: '25px',
+                    letterSpacing: '-1px',
+                    textShadow: '0 2px 20px rgba(0, 0, 0, 0.5)'
+                  }}>
+                    Real-Time Market<br/>Intelligence
+                  </h1>
+                  <p style={{ 
+                    fontSize: '20px', 
+                    color: '#d1d5db',
+                    marginBottom: '35px',
+                    lineHeight: '1.6',
+                    fontWeight: '400'
+                  }}>
+                    Aggregating live data from <span style={{ color: '#fef08a', fontWeight: '900' }}>67+ EXCHANGES</span> with combined order books, <span style={{ color: '#84cc16', fontWeight: '700' }}>VWAP calculations</span>, and arbitrage detection
+                  </p>
+                  <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '15px', marginTop: '40px' }}>
+                    <Link 
+                      href="/news/auth/register"
+                      style={{ 
+                        padding: '18px 40px', 
+                        background: '#dc2626',
+                        color: 'white', 
+                        fontWeight: '900',
+                        fontSize: '16px',
+                        borderRadius: '8px',
+                        textDecoration: 'none',
+                        boxShadow: '0 10px 40px rgba(220, 38, 38, 0.4)',
+                        letterSpacing: '0.5px',
+                        border: '2px solid #dc2626'
+                      }}
+                    >
+                      START WATCHING →
+                    </Link>
+                    <Link 
+                      href="/news/btc"
+                      style={{ 
+                        padding: '18px 40px', 
+                        background: 'rgba(42, 42, 42, 0.8)',
+                        color: 'white', 
+                        fontWeight: '700',
+                        fontSize: '16px',
+                        borderRadius: '8px',
+                        textDecoration: 'none',
+                        border: '2px solid #2a2a2a'
+                      }}
+                    >
+                      EXPLORE MARKETS
+                    </Link>
+                  </div>
+                </div>
+              </div>
+              
+              <div style={{ 
+                background: 'rgba(0, 0, 0, 0.6)',
+                backdropFilter: 'blur(10px)',
+                padding: '18px 25px',
+                borderTop: '1px solid #2a2a2a'
+              }}>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '13px' }}>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '15px' }}>
+                    <span style={{ color: '#6b7280', fontWeight: '600' }}>UPDATED:</span>
+                    <span style={{ fontFamily: 'monospace', fontWeight: '700', color: '#84cc16' }}>{formatTime()}</span>
+                  </div>
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+                    <div style={{ width: '8px', height: '8px', background: '#dc2626', borderRadius: '50%', animation: 'pulse 2s infinite' }}></div>
+                    <span style={{ color: '#dc2626', fontWeight: '900', fontSize: '11px', letterSpacing: '0.5px' }}>LIVE</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* MARKET STATS GRID */}
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '20px', marginTop: '30px' }}>
+              <div style={{ 
+                background: 'linear-gradient(135deg, #1a1a1a, #000000)',
+                border: '1px solid #2a2a2a',
+                borderRadius: '8px',
+                padding: '25px',
+                borderTop: '3px solid #84cc16'
+              }}>
+                <div style={{ fontSize: '11px', color: '#6b7280', textTransform: 'uppercase', letterSpacing: '1px', marginBottom: '10px', fontWeight: '700' }}>
+                  EXCHANGES TRACKED
+                </div>
+                <div style={{ fontSize: '42px', fontWeight: '900', color: 'white', marginBottom: '8px' }}>67+</div>
+                <div style={{ fontSize: '11px', color: '#84cc16', fontWeight: '600' }}>● Real-time aggregation</div>
+              </div>
+              
+              <div style={{ 
+                background: 'linear-gradient(135deg, #1a1a1a, #000000)',
+                border: '1px solid #2a2a2a',
+                borderRadius: '8px',
+                padding: '25px',
+                borderTop: '3px solid #fef08a'
+              }}>
+                <div style={{ fontSize: '11px', color: '#6b7280', textTransform: 'uppercase', letterSpacing: '1px', marginBottom: '10px', fontWeight: '700' }}>
+                  UPDATE FREQUENCY
+                </div>
+                <div style={{ fontSize: '42px', fontWeight: '900', color: 'white', marginBottom: '8px' }}>~60s</div>
+                <div style={{ fontSize: '11px', color: '#fef08a', fontWeight: '600' }}>● Live WebSocket</div>
+              </div>
+              
+              <div style={{ 
+                background: 'linear-gradient(135deg, #1a1a1a, #000000)',
+                border: '1px solid #2a2a2a',
+                borderRadius: '8px',
+                padding: '25px',
+                borderTop: '3px solid #dc2626'
+              }}>
+                <div style={{ fontSize: '11px', color: '#6b7280', textTransform: 'uppercase', letterSpacing: '1px', marginBottom: '10px', fontWeight: '700' }}>
+                  DATA POINTS
+                </div>
+                <div style={{ fontSize: '42px', fontWeight: '900', color: 'white', marginBottom: '8px' }}>1000s</div>
+                <div style={{ fontSize: '11px', color: '#dc2626', fontWeight: '600' }}>● Order books & tickers</div>
+              </div>
+            </div>
+          </div>
+
+          {/* SIDEBAR - LIVE UPDATES */}
+          <div>
+            <div style={{ 
+              background: 'linear-gradient(135deg, #1a1a1a, #000000)',
+              border: '1px solid #2a2a2a',
+              borderRadius: '8px',
+              overflow: 'hidden'
+            }}>
+              <div style={{ background: '#dc2626', padding: '15px 20px', borderBottom: '2px solid #fef08a' }}>
+                <h2 style={{ color: 'white', fontWeight: '900', fontSize: '13px', letterSpacing: '1.5px', margin: 0 }}>
+                  📡 LIVE UPDATES
+                </h2>
+              </div>
+              
+              <div>
+                <div style={{ padding: '20px', borderBottom: '1px solid #1a1a1a', transition: 'background 0.2s' }}>
+                  <div style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
+                    <div style={{ width: '8px', height: '8px', background: '#dc2626', borderRadius: '50%', marginTop: '8px', animation: 'pulse 2s infinite' }}></div>
+                    <div style={{ flex: 1 }}>
+                      <div style={{ fontSize: '10px', color: '#6b7280', marginBottom: '5px', fontWeight: '600' }}>{formatTime()}</div>
+                      <div style={{ fontSize: '14px', color: 'white', fontWeight: '700', marginBottom: '5px' }}>
+                        BTC VWAP: <span style={{ color: '#84cc16' }}>${data.BTC?.vwap.toLocaleString() || '...'}</span>
+                      </div>
+                      <div style={{ fontSize: '11px', color: '#9ca3af' }}>Across {data.BTC?.exchanges_count || 0} exchanges</div>
+                    </div>
+                  </div>
+                </div>
+                
+                <div style={{ padding: '20px', borderBottom: '1px solid #1a1a1a' }}>
+                  <div style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
+                    <div style={{ width: '8px', height: '8px', background: '#dc2626', borderRadius: '50%', marginTop: '8px', animation: 'pulse 2s infinite' }}></div>
+                    <div style={{ flex: 1 }}>
+                      <div style={{ fontSize: '10px', color: '#6b7280', marginBottom: '5px', fontWeight: '600' }}>{formatTime()}</div>
+                      <div style={{ fontSize: '14px', color: 'white', fontWeight: '700', marginBottom: '5px' }}>
+                        ETH VWAP: <span style={{ color: '#84cc16' }}>${data.ETH?.vwap.toLocaleString() || '...'}</span>
+                      </div>
+                      <div style={{ fontSize: '11px', color: '#9ca3af' }}>Across {data.ETH?.exchanges_count || 0} exchanges</div>
+                    </div>
+                  </div>
+                </div>
+                
+                <div style={{ padding: '20px', borderBottom: '1px solid #1a1a1a' }}>
+                  <div style={{ display: 'flex', alignItems: 'flex-start', gap: '12px' }}>
+                    <div style={{ width: '8px', height: '8px', background: '#fef08a', borderRadius: '50%', marginTop: '8px', animation: 'pulse 2s infinite' }}></div>
+                    <div style={{ flex: 1 }}>
+                      <div style={{ fontSize: '10px', color: '#6b7280', marginBottom: '5px', fontWeight: '600' }}>{formatTime()}</div>
+                      <div style={{ fontSize: '14px', color: 'white', fontWeight: '700', marginBottom: '5px' }}>
+                        Order Book Analysis Available
+                      </div>
+                      <div style={{ fontSize: '11px', color: '#9ca3af' }}>Combined depth from all exchanges</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* ORACLE AI TEASER */}
+            <div style={{ 
+              background: 'linear-gradient(135deg, #0c1844, #000000)',
+              border: '1px solid #1e40af',
+              borderRadius: '8px',
+              padding: '25px',
+              marginTop: '20px',
+              borderTop: '3px solid #3b82f6'
+            }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '15px' }}>
+                <span style={{ fontSize: '24px' }}>🤖</span>
+                <h3 style={{ color: 'white', fontWeight: '900', fontSize: '14px', letterSpacing: '1px', margin: 0 }}>
+                  ORACLE AI
+                </h3>
+              </div>
+              <p style={{ fontSize: '13px', color: '#d1d5db', marginBottom: '18px', lineHeight: '1.6' }}>
+                Ask our AI about live market conditions, <span style={{ color: '#84cc16', fontWeight: '700' }}>arbitrage opportunities</span>, and trading insights
+              </p>
+              <Link 
+                href="/news/auth/register"
+                style={{ 
+                  display: 'block',
+                  width: '100%',
+                  padding: '12px',
+                  background: '#3b82f6',
+                  color: 'white',
+                  textAlign: 'center',
+                  fontWeight: '900',
+                  borderRadius: '6px',
+                  textDecoration: 'none',
+                  fontSize: '13px',
+                  letterSpacing: '0.5px',
+                  boxShadow: '0 4px 15px rgba(59, 130, 246, 0.4)'
+                }}
+              >
+                GET ACCESS →
+              </Link>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* FEATURES SECTION */}
+      <div style={{ 
+        background: 'rgba(0, 0, 0, 0.5)',
+        backdropFilter: 'blur(10px)',
+        borderTop: '1px solid #1a1a1a',
+        borderBottom: '1px solid #1a1a1a',
+        padding: '80px 20px'
+      }}>
+        <div style={{ maxWidth: '1400px', margin: '0 auto' }}>
+          <div style={{ textAlign: 'center', marginBottom: '50px' }}>
+            <h2 style={{ fontSize: '36px', fontWeight: '900', marginBottom: '15px', letterSpacing: '-0.5px' }}>
+              COMPREHENSIVE COVERAGE
+            </h2>
+            <p style={{ color: '#9ca3af', fontSize: '16px' }}>Professional-grade market intelligence tools</p>
+          </div>
+          
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '25px' }}>
+            <div style={{ 
+              background: 'linear-gradient(135deg, #1a1a1a, #000000)',
+              border: '1px solid #2a2a2a',
+              borderRadius: '8px',
+              padding: '35px 25px',
+              textAlign: 'center',
+              borderTop: '3px solid #84cc16',
+              transition: 'transform 0.2s'
+            }}>
+              <div style={{ fontSize: '48px', marginBottom: '20px' }}>📊</div>
+              <h3 style={{ color: 'white', fontWeight: '800', marginBottom: '12px', fontSize: '16px' }}>Real-Time VWAP</h3>
+              <p style={{ fontSize: '13px', color: '#9ca3af', lineHeight: '1.6' }}>
+                Volume-weighted pricing across all exchanges
+              </p>
+            </div>
+            
+            <div style={{ 
+              background: 'linear-gradient(135deg, #1a1a1a, #000000)',
+              border: '1px solid #2a2a2a',
+              borderRadius: '8px',
+              padding: '35px 25px',
+              textAlign: 'center',
+              borderTop: '3px solid #fef08a'
+            }}>
+              <div style={{ fontSize: '48px', marginBottom: '20px' }}>📖</div>
+              <h3 style={{ color: 'white', fontWeight: '800', marginBottom: '12px', fontSize: '16px' }}>Order Book Depth</h3>
+              <p style={{ fontSize: '13px', color: '#9ca3af', lineHeight: '1.6' }}>
+                Combined order books from 60+ exchanges
+              </p>
+            </div>
+            
+            <div style={{ 
+              background: 'linear-gradient(135deg, #1a1a1a, #000000)',
+              border: '1px solid #2a2a2a',
+              borderRadius: '8px',
+              padding: '35px 25px',
+              textAlign: 'center',
+              borderTop: '3px solid #dc2626'
+            }}>
+              <div style={{ fontSize: '48px', marginBottom: '20px' }}>💎</div>
+              <h3 style={{ color: 'white', fontWeight: '800', marginBottom: '12px', fontSize: '16px' }}>Arbitrage Detection</h3>
+              <p style={{ fontSize: '13px', color: '#9ca3af', lineHeight: '1.6' }}>
+                Find profitable opportunities instantly
+              </p>
+            </div>
+            
+            <div style={{ 
+              background: 'linear-gradient(135deg, #1a1a1a, #000000)',
+              border: '1px solid #2a2a2a',
+              borderRadius: '8px',
+              padding: '35px 25px',
+              textAlign: 'center',
+              borderTop: '3px solid #3b82f6'
+            }}>
+              <div style={{ fontSize: '48px', marginBottom: '20px' }}>🤖</div>
+              <h3 style={{ color: 'white', fontWeight: '800', marginBottom: '12px', fontSize: '16px' }}>Oracle AI</h3>
+              <p style={{ fontSize: '13px', color: '#9ca3af', lineHeight: '1.6' }}>
+                AI-powered market analysis & insights
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* FOOTER */}
+      <footer style={{ background: '#000000', borderTop: '1px solid #1a1a1a', padding: '40px 20px' }}>
+        <div style={{ maxWidth: '1400px', margin: '0 auto', display: 'flex', alignItems: 'center', justifyContent: 'space-between', fontSize: '13px', color: '#6b7280', flexWrap: 'wrap', gap: '20px' }}>
+          <div>
+            <span style={{ color: 'white', fontWeight: '900', fontSize: '16px' }}>
+              i<span style={{ color: '#dc2626' }}>NEWS</span>
+            </span>
+            <span style={{ margin: '0 12px' }}>|</span>
+            <span>Market Intelligence Network</span>
+          </div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '30px' }}>
+            <Link href="/news" style={{ color: '#6b7280', textDecoration: 'none', fontWeight: '600' }}>Markets</Link>
+            <Link href="/news/auth/login" style={{ color: '#6b7280', textDecoration: 'none', fontWeight: '600' }}>Login</Link>
+            <Link href="/news/auth/register" style={{ color: '#6b7280', textDecoration: 'none', fontWeight: '600' }}>Register</Link>
+          </div>
+        </div>
+      </footer>
+
+      {/* CSS Animations */}
+      <style jsx>{`
+        @keyframes pulse {
+          0%, 100% { opacity: 1; }
+          50% { opacity: 0.6; }
+        }
+      `}</style>
+    </div>
+  );
+}

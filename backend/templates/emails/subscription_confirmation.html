@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscription Confirmation - Interchained</title>
+</head>
+<body style="margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%); color: #ffffff;">
+    <table role="presentation" style="width: 100%; border-collapse: collapse; background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);">
+        <tr>
+            <td align="center" style="padding: 40px 20px;">
+                <!-- Main Container -->
+                <table role="presentation" style="max-width: 600px; width: 100%; border-collapse: collapse; background: linear-gradient(135deg, #1a1a1a 0%, #252525 100%); border-radius: 16px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5), 0 0 1px rgba(251, 191, 36, 0.3); border: 1px solid rgba(251, 191, 36, 0.2); overflow: hidden;">
+                    
+                    <!-- Header with Logo -->
+                    <tr>
+                        <td align="center" style="padding: 40px 30px 30px 30px; background: linear-gradient(135deg, #2a2a2a 0%, #1f1f1f 100%); border-bottom: 1px solid rgba(251, 191, 36, 0.3);">
+                            <div style="display: inline-block; padding: 16px; background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%); border-radius: 12px; box-shadow: 0 8px 24px rgba(251, 191, 36, 0.4); margin-bottom: 20px;">
+                                <img src="{{logo_url}}" alt="Interchained Logo" style="width: 64px; height: 64px; display: block; image-rendering: crisp-edges;" />
+                            </div>
+                            <h1 style="margin: 0 0 8px 0; font-size: 28px; font-weight: 700; background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">
+                                Interchained Node Operators Protocol
+                            </h1>
+                            <p style="margin: 0; color: #9ca3af; font-size: 14px;">Professional Blockchain Infrastructure</p>
+                        </td>
+                    </tr>
+                    
+                    <!-- Success Banner -->
+                    <tr>
+                        <td align="center" style="padding: 30px 30px 20px 30px;">
+                            <div style="background: linear-gradient(135deg, rgba(34, 197, 94, 0.1) 0%, rgba(16, 185, 129, 0.1) 100%); border: 1px solid rgba(34, 197, 94, 0.3); border-radius: 12px; padding: 20px; margin-bottom: 20px;">
+                                <div style="font-size: 48px; margin-bottom: 10px;">🎉</div>
+                                <h2 style="margin: 0 0 8px 0; color: #10b981; font-size: 24px; font-weight: 700;">Subscription Activated!</h2>
+                                <p style="margin: 0; color: #d1d5db; font-size: 14px;">Your premium node operator account is now live</p>
+                            </div>
+                        </td>
+                    </tr>
+                    
+                    <!-- Main Content -->
+                    <tr>
+                        <td style="padding: 0 30px 30px 30px;">
+                            <p style="margin: 0 0 20px 0; color: #e5e7eb; font-size: 16px; line-height: 1.6;">
+                                Welcome to the elite tier of Interchained node operators! Your <strong style="color: #fbbf24;">{{tier_name}}</strong> subscription has been successfully activated.
+                            </p>
+                            
+                            <!-- Subscription Details Card -->
+                            <table role="presentation" style="width: 100%; border-collapse: collapse; background: rgba(0, 0, 0, 0.3); border: 1px solid rgba(251, 191, 36, 0.2); border-radius: 12px; margin-bottom: 25px; overflow: hidden;">
+                                <tr>
+                                    <td style="padding: 20px;">
+                                        <h3 style="margin: 0 0 15px 0; color: #fbbf24; font-size: 18px; font-weight: 600;">📦 Subscription Details</h3>
+                                        
+                                        <table role="presentation" style="width: 100%; border-collapse: collapse;">
+                                            <tr>
+                                                <td style="padding: 8px 0; color: #9ca3af; font-size: 14px;">Tier:</td>
+                                                <td style="padding: 8px 0; color: #ffffff; font-size: 14px; font-weight: 600; text-align: right;">{{tier_name}}</td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding: 8px 0; color: #9ca3af; font-size: 14px;">Duration:</td>
+                                                <td style="padding: 8px 0; color: #ffffff; font-size: 14px; font-weight: 600; text-align: right;">{{duration_days}} Days</td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding: 8px 0; color: #9ca3af; font-size: 14px;">IGP Boost:</td>
+                                                <td style="padding: 8px 0; color: #10b981; font-size: 14px; font-weight: 600; text-align: right;">+{{boost_percentage}}%</td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding: 8px 0; color: #9ca3af; font-size: 14px;">Node Limit:</td>
+                                                <td style="padding: 8px 0; color: #60a5fa; font-size: 14px; font-weight: 600; text-align: right;">{{node_limit}}</td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding: 8px 0; color: #9ca3af; font-size: 14px;">Daily Airdrop:</td>
+                                                <td style="padding: 8px 0; color: #fbbf24; font-size: 14px; font-weight: 600; text-align: right;">{{airdrop_amount}} ITC</td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                            <!-- Payment Details Card -->
+                            <table role="presentation" style="width: 100%; border-collapse: collapse; background: rgba(0, 0, 0, 0.3); border: 1px solid rgba(107, 114, 128, 0.3); border-radius: 12px; margin-bottom: 25px; overflow: hidden;">
+                                <tr>
+                                    <td style="padding: 20px;">
+                                        <h3 style="margin: 0 0 15px 0; color: #d1d5db; font-size: 18px; font-weight: 600;">💳 Payment Information</h3>
+                                        
+                                        <table role="presentation" style="width: 100%; border-collapse: collapse;">
+                                            <tr>
+                                                <td style="padding: 8px 0; color: #9ca3af; font-size: 13px;">Order ID:</td>
+                                                <td style="padding: 8px 0; color: #ffffff; font-size: 13px; font-family: monospace; text-align: right;">{{order_id}}</td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding: 8px 0; color: #9ca3af; font-size: 13px;">Payment ID:</td>
+                                                <td style="padding: 8px 0; color: #ffffff; font-size: 13px; font-family: monospace; text-align: right;">{{payment_id}}</td>
+                                            </tr>
+                                            {{#invoice_id}}
+                                            <tr>
+                                                <td style="padding: 8px 0; color: #9ca3af; font-size: 13px;">Invoice ID:</td>
+                                                <td style="padding: 8px 0; color: #ffffff; font-size: 13px; font-family: monospace; text-align: right;">{{invoice_id}}</td>
+                                            </tr>
+                                            {{/invoice_id}}
+                                            <tr>
+                                                <td style="padding: 8px 0; color: #9ca3af; font-size: 13px;">Payment Status:</td>
+                                                <td style="padding: 8px 0; text-align: right;"><span style="background: rgba(34, 197, 94, 0.2); color: #10b981; padding: 4px 12px; border-radius: 6px; font-size: 12px; font-weight: 600;">CONFIRMED</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td style="padding: 8px 0; color: #9ca3af; font-size: 13px;">Amount Paid:</td>
+                                                <td style="padding: 8px 0; color: #10b981; font-size: 14px; font-weight: 600; text-align: right;">{{amount_paid}} {{currency}}</td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                            <!-- Premium Features -->
+                            <div style="background: linear-gradient(135deg, rgba(251, 191, 36, 0.05) 0%, rgba(245, 158, 11, 0.05) 100%); border: 1px solid rgba(251, 191, 36, 0.2); border-radius: 12px; padding: 20px; margin-bottom: 25px;">
+                                <h3 style="margin: 0 0 15px 0; color: #fbbf24; font-size: 18px; font-weight: 600;">✨ Your Premium Benefits</h3>
+                                <ul style="margin: 0; padding: 0 0 0 20px; color: #d1d5db; font-size: 14px; line-height: 1.8;">
+                                    <li><strong style="color: #fbbf24;">Enhanced IGP Earnings:</strong> {{boost_percentage}}% boost on all points</li>
+                                    <li><strong style="color: #fbbf24;">Daily Airdrops:</strong> Claim {{airdrop_amount}} ITC every 24 hours</li>
+                                    <li><strong style="color: #fbbf24;">Referral Bonuses:</strong> Earn 10% on your referrals' new points</li>
+                                    <li><strong style="color: #fbbf24;">Priority Support:</strong> Fast-tracked assistance</li>
+                                    <li><strong style="color: #fbbf24;">Extended Capacity:</strong> Run up to {{node_limit}} nodes</li>
+                                </ul>
+                            </div>
+                            
+                            <!-- CTA Button -->
+                            <table role="presentation" style="width: 100%; border-collapse: collapse; margin-bottom: 20px;">
+                                <tr>
+                                    <td align="center" style="padding: 10px 0;">
+                                        <a href="{{dashboard_url}}" style="display: inline-block; background: linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%); color: #000000; text-decoration: none; padding: 16px 40px; border-radius: 10px; font-weight: 700; font-size: 16px; box-shadow: 0 4px 16px rgba(251, 191, 36, 0.4);">
+                                            🚀 Access Your Dashboard
+                                        </a>
+                                    </td>
+                                </tr>
+                            </table>
+                            
+                            <p style="margin: 20px 0 0 0; color: #9ca3af; font-size: 13px; line-height: 1.6; text-align: center;">
+                                Questions? We're here to help! Contact our support team anytime.
+                            </p>
+                        </td>
+                    </tr>
+                    
+                    <!-- Footer -->
+                    <tr>
+                        <td style="padding: 30px; background: rgba(0, 0, 0, 0.3); border-top: 1px solid rgba(107, 114, 128, 0.2);">
+                            <p style="margin: 0 0 10px 0; color: #6b7280; font-size: 12px; text-align: center; line-height: 1.6;">
+                                This email confirms your subscription to the Interchained Node Operators Protocol.<br/>
+                                Keep this email for your records.
+                            </p>
+                            <p style="margin: 0; color: #4b5563; font-size: 11px; text-align: center;">
+                                © 2025 Interchained. All rights reserved.
+                            </p>
+                        </td>
+                    </tr>
+                    
+                </table>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>

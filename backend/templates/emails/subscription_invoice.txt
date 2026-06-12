@@ -1,0 +1,61 @@
+===============================================
+SUBSCRIPTION INVOICE - INTERCHAINED
+===============================================
+
+Hello,
+
+Thank you for choosing {{tier_name}}! Your subscription invoice has been created and is ready for payment.
+
+-------------------------------------------
+INVOICE DETAILS
+-------------------------------------------
+
+Plan:          {{tier_name}}
+Duration:      {{duration_days}} Days
+Amount:        ${{price_usd}} USD
+
+Order ID:      {{order_id}}
+Invoice ID:    {{invoice_id}}
+
+-------------------------------------------
+⚠️  IMPORTANT - SAVE YOUR PAYMENT ID!
+-------------------------------------------
+
+After completing payment, NowPayments will show you a PAYMENT ID. 
+Please save this ID - you'll need it to verify your subscription 
+and complete registration.
+
+-------------------------------------------
+SUBSCRIPTION BENEFITS
+-------------------------------------------
+
+✓ +{{boost_percentage}}% IGP Boost on all earnings
+✓ {{airdrop_amount}} ITC daily airdrops
+✓ Up to {{node_limit}} nodes capacity
+✓ Priority support
+
+-------------------------------------------
+COMPLETE YOUR PAYMENT
+-------------------------------------------
+
+Click here to pay now:
+{{payment_url}}
+
+Secure payment powered by NowPayments
+
+-------------------------------------------
+WHAT HAPPENS NEXT?
+-------------------------------------------
+
+1. Complete your payment using the link above
+2. SAVE the Payment ID from NowPayments
+3. Use your Payment ID in the Recovery Portal to get your registration token
+   Recovery Portal: {{recovery_url}}
+4. Create your account and start earning with premium benefits!
+
+-------------------------------------------
+
+Questions? Contact our support team:
+support@interchained.org
+
+© 2025 Interchained Node Operators. All rights reserved.

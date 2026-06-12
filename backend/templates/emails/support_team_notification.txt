@@ -1,0 +1,15 @@
+🎫 NEW SUPPORT TICKET - {{priority}}
+
+TICKET ID: {{ticket_id}}
+
+FROM: {{name}} ({{email}})
+SUBJECT: {{subject}}
+
+MESSAGE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+{{message}}
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+View in Admin Panel: {{admin_url}}
+
+💡 Tip: Reply to this email and it will be threaded with the ticket conversation.

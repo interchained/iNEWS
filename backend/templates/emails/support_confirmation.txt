@@ -1,0 +1,35 @@
+🎉 WE GOT YOUR MESSAGE!
+
+Hi {{name}},
+
+Thanks for reaching out to Interchained Node Operators Protocol! We've received your support request and our team is on it.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+TICKET DETAILS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Ticket ID: {{ticket_id}}
+Subject: {{subject}}
+
+Your Message:
+{{message}}
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⏱️ WHAT HAPPENS NEXT?
+
+• Our amazing support team will review your ticket 📋
+• You'll receive a personalized response via email 📧
+• We typically respond within 24-48 hours ⚡
+• All replies will appear in this email thread 💬
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+We're here to help! 🤝
+
+Feel free to reply to this email if you have additional information.
+Your satisfaction is our top priority! ⭐
+
+Best regards,
+Interchained Node Operators Protocol Team
+Building the future of decentralized infrastructure 🚀

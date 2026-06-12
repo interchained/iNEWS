@@ -1,0 +1,268 @@
+            return True, "Comment verified!"
+        
+        return False, "Please comment on at least one post to complete this task"
+        
+    except Exception as e:
+        print(f"❌ Comment verification error: {str(e)}")
+        return False, f"Verification error: {str(e)}"
+    
+    finally:
+        await redis_client.aclose()
+
+
+async def verify_write_article(username: str) -> Tuple[bool, str]:
+    """
+    Verify user has written at least one article
+    Checks the inews:blog:author:{username} sorted set for published or pending articles
+    Returns (success, message)
+    """
+    redis_client = await redis.from_url(get_redis_url(), decode_responses=True)
+    
+    try:
+        # Check user's authored articles
+        author_posts_key = f"inews:blog:author:{username}"
+        post_count = await redis_client.zcard(author_posts_key)
+        
+        if post_count and post_count > 0:
+            return True, "Article creation verified! Welcome to the creator community!"
+        
+        return False, "Please write at least one article to complete this task"
+        
+    except Exception as e:
+        print(f"❌ Write article verification error: {str(e)}")
+        return False, f"Verification error: {str(e)}"
+    
+    finally:
+        await redis_client.aclose()
+
+
+async def verify_check_market(username: str) -> Tuple[bool, str]:
+    """
+    Verify user has visited the market page
+    Tracks page visits in Redis
+    Returns (success, message)
+    """
+    redis_client = await redis.from_url(get_redis_url(), decode_responses=True)
+    
+    try:
+        # Check if user has visited market page
+        visit_key = f"quest:visit:market:{username}"
+        visited = await redis_client.get(visit_key)
+        
+        if visited:
+            return True, "Market page visit verified!"
+        
+        return False, "Please visit the Market page to complete this task"
+        
+    except Exception as e:
+        print(f"❌ Market visit verification error: {str(e)}")
+        return False, f"Verification error: {str(e)}"
+    
+    finally:
+        await redis_client.aclose()
+
+
+async def verify_view_drops(username: str) -> Tuple[bool, str]:
+    """
+    Verify user has visited the Drops feed page
+    Tracks page visits in Redis
+    Returns (success, message)
+    """
+    redis_client = await redis.from_url(get_redis_url(), decode_responses=True)
+    
+    try:
+        # Check if user has visited drops page
+        visit_key = f"quest:visit:drops:{username}"
+        visited = await redis_client.get(visit_key)
+        
+        if visited:
+            return True, "Drops feed visit verified!"
+        
+        return False, "Please visit the Drops feed to complete this task"
+        
+    except Exception as e:
+        print(f"❌ Drops visit verification error: {str(e)}")
+        return False, f"Verification error: {str(e)}"
+    
+    finally:
+        await redis_client.aclose()
+
+
+async def verify_join_telegram(username: str) -> Tuple[bool, str]:
+    """
+    Auto-verify Telegram join task
+    No validation needed - just a friendly suggestion
+    Returns (success, message)
+    """
+    return True, "Thanks for checking out our Telegram communities! 🎉"
+
+
+async def verify_check_profile(username: str) -> Tuple[bool, str]:
+    """
+    Verify user has visited their profile & wallet page
+    Tracks page visits in Redis
+    Returns (success, message)
+    """
+    redis_client = await redis.from_url(get_redis_url(), decode_responses=True)
+    
+    try:
+        # Check if user has visited their profile page
+        visit_key = f"quest:visit:profile:{username}"
+        visited = await redis_client.get(visit_key)
+        
+        if visited:
+            return True, "Profile page visit verified!"
+        
+        return False, "Please visit your Profile & Wallet page to complete this task"
+        
+    except Exception as e:
+        print(f"❌ Profile visit verification error: {str(e)}")
+        return False, f"Verification error: {str(e)}"
+    
+    finally:
+        await redis_client.aclose()
+
+
+async def claim_welcome_bonus(username: str, email: str, ip_address: str, twitter_handle: Optional[str] = None) -> Tuple[bool, str]:
+    """
+    Claim $20.74 USDx welcome bonus after completing all quests
+    Uses atomic operations to prevent double-claiming
+    Returns (success, message)
+    """
+    redis_client = await redis.from_url(get_redis_url(), decode_responses=True)
+    
+    try:
+        # Get quest progress
+        progress_str = await redis_client.get(f"quest:{username}:progress")
+        if not progress_str:
+            return False, "Quest not initialized"
+        
+        progress = json.loads(progress_str)
+        
+        # Check if bonus already claimed
+        if progress.get("bonus_claimed"):
+            return False, "Welcome bonus already claimed"
+        
+        # Check if all tiers completed
+        all_tiers_complete = (
+            progress.get("tier_1_social", False) and
+            progress.get("tier_2_engagement", False) and
+            progress.get("tier_3_explore", False)
+        )
+        
+        if not all_tiers_complete:
+            return False, "Complete all quest tiers to claim bonus"
+        
+        # Anti-abuse checks
+        ip_unique, existing_ip_user = await check_ip_uniqueness(ip_address)
+        if not ip_unique:
+            return False, f"This IP address has already claimed the welcome bonus (user: {existing_ip_user})"
+        
+        email_unique, existing_email_user = await check_email_uniqueness(email)
+        if not email_unique:
+            return False, f"This email has already claimed the welcome bonus (user: {existing_email_user})"
+        
+        # Check wallet email uniqueness (if wallet_email task was completed)
+        # IMPORTANT: Allow if the wallet email is registered to THIS user (from their verification step)
+        wallet_email = progress.get("wallet_email")
+        if wallet_email:
+            wallet_email_unique, existing_wallet_user = await check_wallet_email_uniqueness(wallet_email)
+            if not wallet_email_unique and existing_wallet_user != username:
+                # Only block if ANOTHER user claimed this wallet email
+                return False, f"This wallet email has already been used for quest verification (user: {existing_wallet_user})"
+        
+        # COMMENTED OUT: Twitter uniqueness check disabled
+        # if twitter_handle:
+        #     twitter_unique, existing_twitter_user = await check_twitter_uniqueness(twitter_handle)
+        #     if not twitter_unique:
+        #         return False, f"This Twitter handle has already claimed the welcome bonus (user: {existing_twitter_user})"
+        
+        # Atomic credit operation
+        success, new_balance = await atomic_credit_usdx(username, WELCOME_BONUS_AMOUNT, "welcome_bonus")
+        
+        if not success:
+            return False, "Failed to credit welcome bonus"
+        
+        # Mark as claimed and register anti-abuse markers
+        progress["bonus_claimed"] = True
+        progress["bonus_claimed_at"] = datetime.utcnow().isoformat()
+        progress["bonus_amount"] = WELCOME_BONUS_AMOUNT
+        
+        # Store updated progress
+        await redis_client.set(
+            f"quest:{username}:progress",
+            json.dumps(progress)
+        )
+        
+        # Register anti-abuse markers (permanent)
+        ip_hash = hash_ip(ip_address)
+        await redis_client.set(f"quest:ip:{ip_hash}", username)
+        await redis_client.set(f"quest:email:{email.lower().strip()}", username)
+        
+        # Register wallet email as used (NORMALIZE to lowercase)
+        if wallet_email:
+            await redis_client.set(f"quest:wallet_email:{wallet_email.lower().strip()}", username)
+        
+        # COMMENTED OUT: Twitter handle tracking disabled
+        # if twitter_handle:
+        #     normalized_handle = twitter_handle.lower().strip().lstrip('@')
+        #     await redis_client.set(f"quest:twitter:{normalized_handle}", username)
+        
+        return True, f"Welcome bonus claimed! ${WELCOME_BONUS_AMOUNT} USDx credited to your account"
+        
+    finally:
+        await redis_client.aclose()
+
+
+async def admin_reset_quest(username: str, admin_username: str) -> Tuple[bool, str]:
+    """
+    Admin override: Reset quest progress for a user
+    SECURITY: Only callable by super_admin
+    """
+    redis_client = await redis.from_url(get_redis_url(), decode_responses=True)
+    
+    try:
+        # Get quest progress
+        progress_str = await redis_client.get(f"quest:{username}:progress")
+        if not progress_str:
+            return False, "Quest not found"
+        
+        progress = json.loads(progress_str)
+        
+        # Remove anti-abuse markers
+        if progress.get("ip_address"):
+            await redis_client.delete(f"quest:ip:{progress['ip_address']}")
+        
+        if progress.get("email"):
+            await redis_client.delete(f"quest:email:{progress['email']}")
+        
+        # Remove wallet email registration
+        if progress.get("wallet_email"):
+            await redis_client.delete(f"quest:wallet_email:{progress['wallet_email']}")
+        
+        # COMMENTED OUT: Twitter handle tracking disabled
+        # if progress.get("twitter_handle"):
+        #     normalized = progress['twitter_handle'].lower().strip().lstrip('@')
+        #     await redis_client.delete(f"quest:twitter:{normalized}")
+        
+        # Delete quest progress
+        await redis_client.delete(f"quest:{username}:progress")
+        
+        return True, f"Quest reset for {username} by admin {admin_username}"
+        
+    finally:
+        await redis_client.aclose()
+
+
+def get_quest_tiers() -> Dict:
+    """Get quest tier structure for frontend"""
+    return QUEST_TIERS
+
+
+def calculate_total_points() -> int:
+    """Calculate total points available across all tiers"""
+    total = 0
+    for tier_data in QUEST_TIERS.values():
+        for task in tier_data["tasks"]:
+            total += task["points"]
+    return total

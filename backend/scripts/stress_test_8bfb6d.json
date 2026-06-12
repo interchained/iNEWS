@@ -1,0 +1,37 @@
+{
+  "backers": {},
+  "projects": {
+    "itc-stress-8bfb6d-1": {
+      "success": true,
+      "project_id": "2437cabf-5e51-441e-ac91-832e219da1fc",
+      "status": "upcoming",
+      "listing_deposit": 100.0,
+      "listing_deposit_currency": "iUSD",
+      "message": "Project created successfully! $100.00 iUSD listing deposit deducted. This will be refunded when your project reaches soft cap and finalizes."
+    },
+    "itc-stress-8bfb6d-2": {
+      "success": true,
+      "project_id": "28846017-a930-4640-93ef-28d6b341126e",
+      "status": "upcoming",
+      "listing_deposit": 100.0,
+      "listing_deposit_currency": "iUSD",
+      "message": "Project created successfully! $100.00 iUSD listing deposit deducted. This will be refunded when your project reaches soft cap and finalizes."
+    },
+    "itc-stress-8bfb6d-3": {
+      "success": true,
+      "project_id": "9001eb1e-af0a-4b7b-aaeb-9a6988e1ba87",
+      "status": "upcoming",
+      "listing_deposit": 100.0,
+      "listing_deposit_currency": "iUSD",
+      "message": "Project created successfully! $100.00 iUSD listing deposit deducted. This will be refunded when your project reaches soft cap and finalizes."
+    },
+    "itc-stress-8bfb6d-4": {
+      "success": true,
+      "project_id": "cda46edc-503c-4133-bbd0-4cd854aefa8b",
+      "status": "upcoming",
+      "listing_deposit": 100.0,
+      "listing_deposit_currency": "iUSD",
+      "message": "Project created successfully! $100.00 iUSD listing deposit deducted. This will be refunded when your project reaches soft cap and finalizes."
+    }
+  }
+}

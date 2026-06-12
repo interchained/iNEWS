@@ -1,0 +1,417 @@
+'use client';
+
+import React, { useState, useEffect } from 'react';
+import { useRouter } from 'next/navigation';
+import axios from 'axios';
+import { getApiUrl } from '@/lib/api';
+import Sparkline from '@/app/components/iNEWS/Sparkline';
+
+interface ITCSource {
+  price: number;
+  volume: number;
+}
+
+interface ITCData {
+  vwap: number;
+  source_count: number;
+  volume_24h: number;
+  high_24h: number;
+  low_24h: number;
+  change_24h: number;
+  sources: Record<string, ITCSource>;
+}
+
+export default function ITCPage() {
+  const router = useRouter();
+  const [itcData, setItcData] = useState<ITCData | null>(null);
+  const [historyData, setHistoryData] = useState<number[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [selectedTimespan, setSelectedTimespan] = useState<string>('24H');
+
+  useEffect(() => {
+    loadITCData();
+    loadHistoryData();
+    
+    // Refresh every 30 seconds
+    const interval = setInterval(() => {
+      loadITCData();
+    }, 30000);
+    
+    return () => clearInterval(interval);
+  }, []);
+
+  useEffect(() => {
+    loadHistoryData();
+  }, [selectedTimespan]);
+
+  const loadITCData = async () => {
+    try {
+      const response = await axios.get(`${getApiUrl()}/api/inews/aggregator/ticker/itc`);
+      if (response.data) {
+        setItcData(response.data);
+      }
+    } catch (error) {
+      console.error('Error loading ITC data:', error);
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const loadHistoryData = async () => {
+    try {
+      const response = await axios.get(
+        `${getApiUrl()}/api/inews/aggregator/vwap/history/itc?timespan=${selectedTimespan}`
+      );
+      if (response.data && Array.isArray(response.data.data)) {
+        const points = response.data.data.map((point: any) => point.value || 0);
+        setHistoryData(points);
+      }
+    } catch (error) {
+      console.error('Error loading history:', error);
+    }
+  };
+
+  const timespans = [
+    { label: '1H', value: '1H' },
+    { label: '6H', value: '6H' },
+    { label: '24H', value: '24H' },
+    { label: '7D', value: '7D' },
+    { label: '30D', value: '30D' },
+    { label: 'ALL', value: 'ALL' }
+  ];
+
+  if (loading) {
+    return (
+      <div className="min-h-screen bg-[#0a0a0a] text-white flex items-center justify-center">
+        <div className="text-lg">Loading ITC data...</div>
+      </div>
+    );
+  }
+
+  const change24h = itcData?.change_24h || 0;
+  const isPositive = change24h >= 0;
+
+  return (
+    <div className="min-h-screen text-white" style={{
+      background: 'linear-gradient(135deg, #0a0a0a 0%, #0f1419 50%, #0a0a0a 100%)'
+    }}>
+      {/* Header */}
+      <div className="border-b sticky top-0 z-10" style={{
+        borderColor: 'rgba(0, 212, 106, 0.2)',
+        background: 'rgba(10, 10, 10, 0.85)',
+        backdropFilter: 'blur(20px)',
+        boxShadow: '0 4px 20px rgba(0, 212, 106, 0.1)'
+      }}>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+          <button
+            onClick={() => router.back()}
+            className="mb-4 flex items-center gap-2 transition-all duration-300"
+            style={{
+              color: '#9ca3af',
+              textShadow: '0 0 10px rgba(0, 212, 106, 0)'
+            }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.color = '#ffffff';
+              e.currentTarget.style.textShadow = '0 0 10px rgba(0, 212, 106, 0.5)';
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.color = '#9ca3af';
+              e.currentTarget.style.textShadow = '0 0 10px rgba(0, 212, 106, 0)';
+            }}
+          >
+            ← Back to Markets
+          </button>
+          <div className="flex items-center gap-4">
+            <div className="w-16 h-16 rounded-full flex items-center justify-center text-2xl font-bold" style={{
+              background: 'linear-gradient(135deg, #00D46A 0%, #00a854 100%)',
+              boxShadow: '0 0 30px rgba(0, 212, 106, 0.5), 0 0 60px rgba(0, 212, 106, 0.3), inset 0 0 20px rgba(255, 255, 255, 0.1)'
+            }}>
+              ITC
+            </div>
+            <div>
+              <h1 className="text-3xl font-bold bg-clip-text text-transparent" style={{
+                backgroundImage: 'linear-gradient(90deg, #00D46A 0%, #00ff88 50%, #00D46A 100%)',
+                backgroundSize: '200% 100%',
+                animation: 'shimmer 3s infinite',
+                textShadow: '0 0 20px rgba(0, 212, 106, 0.3)'
+              }}>
+                Interchained (ITC)
+              </h1>
+              <p className="mt-1" style={{
+                color: '#9ca3af',
+                textShadow: '0 0 5px rgba(0, 212, 106, 0.2)'
+              }}>Native Interchained Ecosystem Coin</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        {/* Main Stats Card */}
+        <div className="rounded-xl p-8 mb-8" style={{
+          background: 'linear-gradient(135deg, rgba(0, 212, 106, 0.05) 0%, rgba(15, 20, 25, 0.8) 50%, rgba(0, 212, 106, 0.05) 100%)',
+          border: '2px solid rgba(0, 212, 106, 0.3)',
+          boxShadow: '0 0 40px rgba(0, 212, 106, 0.15), 0 0 80px rgba(0, 212, 106, 0.1), inset 0 0 60px rgba(0, 212, 106, 0.03)',
+          backdropFilter: 'blur(10px)'
+        }}>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            {/* VWAP */}
+            <div className="relative p-6 rounded-lg" style={{
+              background: 'linear-gradient(135deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 212, 106, 0.05) 100%)',
+              border: '1px solid rgba(0, 212, 106, 0.2)',
+              boxShadow: '0 4px 20px rgba(0, 212, 106, 0.1)'
+            }}>
+              <div className="text-xs mb-3 tracking-wider" style={{
+                color: '#00D46A',
+                textShadow: '0 0 10px rgba(0, 212, 106, 0.5)',
+                fontWeight: 600
+              }}>VOLUME-WEIGHTED AVERAGE PRICE</div>
+              <div className="text-5xl font-bold bg-clip-text text-transparent mb-3" style={{
+                backgroundImage: 'linear-gradient(135deg, #00D46A 0%, #00ff88 50%, #00D46A 100%)',
+                backgroundSize: '200% 100%',
+                textShadow: '0 0 30px rgba(0, 212, 106, 0.3), 0 0 60px rgba(0, 212, 106, 0.2)',
+                animation: 'shimmer 4s infinite'
+              }}>
+                ${itcData?.vwap.toFixed(6) || '0.000000'}
+              </div>
+              <div className="text-lg font-bold" style={{
+                color: isPositive ? '#84cc16' : '#dc2626',
+                textShadow: isPositive 
+                  ? '0 0 15px rgba(132, 204, 22, 0.5)' 
+                  : '0 0 15px rgba(220, 38, 38, 0.5)'
+              }}>
+                {isPositive ? '↑' : '↓'} {Math.abs(change24h).toFixed(2)}% (24h)
+              </div>
+            </div>
+
+            {/* Volume */}
+            <div className="relative p-6 rounded-lg" style={{
+              background: 'linear-gradient(135deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 212, 106, 0.05) 100%)',
+              border: '1px solid rgba(0, 212, 106, 0.2)',
+              boxShadow: '0 4px 20px rgba(0, 212, 106, 0.1)'
+            }}>
+              <div className="text-xs mb-3 tracking-wider" style={{
+                color: '#00D46A',
+                textShadow: '0 0 10px rgba(0, 212, 106, 0.5)',
+                fontWeight: 600
+              }}>24H VOLUME</div>
+              <div className="text-3xl font-bold mb-3" style={{
+                color: '#ffffff',
+                textShadow: '0 0 20px rgba(255, 255, 255, 0.3)'
+              }}>
+                {itcData?.volume_24h.toLocaleString(undefined, {
+                  minimumFractionDigits: 2,
+                  maximumFractionDigits: 2
+                })} ITC
+              </div>
+              <div className="text-sm" style={{
+                color: '#9ca3af',
+                textShadow: '0 0 5px rgba(0, 212, 106, 0.2)'
+              }}>
+                High: <span style={{ color: '#00D46A' }}>${itcData?.high_24h.toFixed(6)}</span> | Low: <span style={{ color: '#dc2626' }}>${itcData?.low_24h.toFixed(6)}</span>
+              </div>
+            </div>
+
+            {/* Sources */}
+            <div className="relative p-6 rounded-lg" style={{
+              background: 'linear-gradient(135deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 212, 106, 0.05) 100%)',
+              border: '1px solid rgba(0, 212, 106, 0.2)',
+              boxShadow: '0 4px 20px rgba(0, 212, 106, 0.1)'
+            }}>
+              <div className="text-xs mb-3 tracking-wider" style={{
+                color: '#00D46A',
+                textShadow: '0 0 10px rgba(0, 212, 106, 0.5)',
+                fontWeight: 600
+              }}>DATA SOURCES</div>
+              <div className="text-3xl font-bold mb-3" style={{
+                color: '#00D46A',
+                textShadow: '0 0 20px rgba(0, 212, 106, 0.5), 0 0 40px rgba(0, 212, 106, 0.3)'
+              }}>
+                {itcData?.source_count || 0} Active
+              </div>
+              <div className="text-sm" style={{
+                color: '#9ca3af',
+                textShadow: '0 0 5px rgba(0, 212, 106, 0.2)'
+              }}>
+                Multi-exchange aggregation
+              </div>
+            </div>
+          </div>
+
+          {/* Sparkline Chart */}
+          {historyData.length > 0 && (
+            <div className="mt-8 pt-8" style={{
+              borderTop: '1px solid rgba(0, 212, 106, 0.2)'
+            }}>
+              <div className="flex justify-between items-center mb-4">
+                <div className="text-xs tracking-wider" style={{
+                  color: '#00D46A',
+                  textShadow: '0 0 10px rgba(0, 212, 106, 0.5)',
+                  fontWeight: 600
+                }}>PRICE HISTORY</div>
+                <div className="flex gap-2">
+                  {timespans.map((ts) => (
+                    <button
+                      key={ts.value}
+                      onClick={() => setSelectedTimespan(ts.value)}
+                      className="px-3 py-1 rounded text-sm transition-all duration-300"
+                      style={selectedTimespan === ts.value ? {
+                        background: 'linear-gradient(135deg, #00D46A 0%, #00a854 100%)',
+                        color: '#000000',
+                        fontWeight: 700,
+                        boxShadow: '0 0 15px rgba(0, 212, 106, 0.5), inset 0 0 10px rgba(255, 255, 255, 0.2)'
+                      } : {
+                        background: 'rgba(31, 41, 55, 0.8)',
+                        color: '#9ca3af',
+                        border: '1px solid rgba(75, 85, 99, 0.5)'
+                      }}
+                      onMouseEnter={(e) => {
+                        if (selectedTimespan !== ts.value) {
+                          e.currentTarget.style.background = 'rgba(55, 65, 81, 0.9)';
+                          e.currentTarget.style.borderColor = 'rgba(0, 212, 106, 0.3)';
+                        }
+                      }}
+                      onMouseLeave={(e) => {
+                        if (selectedTimespan !== ts.value) {
+                          e.currentTarget.style.background = 'rgba(31, 41, 55, 0.8)';
+                          e.currentTarget.style.borderColor = 'rgba(75, 85, 99, 0.5)';
+                        }
+                      }}
+                    >
+                      {ts.label}
+                    </button>
+                  ))}
+                </div>
+              </div>
+              <div className="rounded-lg p-6" style={{
+                background: 'linear-gradient(135deg, rgba(0, 0, 0, 0.6) 0%, rgba(0, 212, 106, 0.03) 100%)',
+                border: '1px solid rgba(0, 212, 106, 0.2)',
+                boxShadow: '0 0 30px rgba(0, 212, 106, 0.1), inset 0 0 40px rgba(0, 0, 0, 0.5)'
+              }}>
+                <Sparkline
+                  data={historyData}
+                  width={900}
+                  height={200}
+                  color="#00D46A"
+                />
+              </div>
+            </div>
+          )}
+        </div>
+
+        {/* Source Breakdown */}
+        <div className="rounded-xl p-8" style={{
+          background: 'linear-gradient(135deg, rgba(0, 212, 106, 0.05) 0%, rgba(15, 20, 25, 0.8) 50%, rgba(0, 212, 106, 0.05) 100%)',
+          border: '2px solid rgba(0, 212, 106, 0.3)',
+          boxShadow: '0 0 40px rgba(0, 212, 106, 0.15), 0 0 80px rgba(0, 212, 106, 0.1)',
+          backdropFilter: 'blur(10px)'
+        }}>
+          <h2 className="text-2xl font-bold mb-6 bg-clip-text text-transparent" style={{
+            backgroundImage: 'linear-gradient(90deg, #00D46A 0%, #00ff88 50%, #00D46A 100%)',
+            backgroundSize: '200% 100%',
+            animation: 'shimmer 4s infinite',
+            textShadow: '0 0 20px rgba(0, 212, 106, 0.3)'
+          }}>
+            Exchange Sources
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+            {itcData?.sources && Object.entries(itcData.sources).map(([name, source]) => (
+              <div
+                key={name}
+                className="rounded-lg p-4 transition-all duration-300 cursor-pointer"
+                style={{
+                  background: 'linear-gradient(135deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 212, 106, 0.03) 100%)',
+                  border: '1px solid rgba(75, 85, 99, 0.5)',
+                  boxShadow: '0 2px 10px rgba(0, 0, 0, 0.3)'
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.borderColor = 'rgba(0, 212, 106, 0.6)';
+                  e.currentTarget.style.boxShadow = '0 0 25px rgba(0, 212, 106, 0.3), 0 0 50px rgba(0, 212, 106, 0.1)';
+                  e.currentTarget.style.transform = 'translateY(-2px)';
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.borderColor = 'rgba(75, 85, 99, 0.5)';
+                  e.currentTarget.style.boxShadow = '0 2px 10px rgba(0, 0, 0, 0.3)';
+                  e.currentTarget.style.transform = 'translateY(0)';
+                }}
+              >
+                <div className="flex justify-between items-start mb-2">
+                  <div className="font-semibold" style={{
+                    color: '#00D46A',
+                    textShadow: '0 0 10px rgba(0, 212, 106, 0.5)'
+                  }}>{name}</div>
+                  <div className="text-xs px-2 py-1 rounded" style={{
+                    background: 'rgba(0, 212, 106, 0.2)',
+                    color: '#00D46A',
+                    border: '1px solid rgba(0, 212, 106, 0.3)',
+                    boxShadow: '0 0 10px rgba(0, 212, 106, 0.2)'
+                  }}>LIVE</div>
+                </div>
+                <div className="text-2xl font-bold mb-1" style={{
+                  color: '#ffffff',
+                  textShadow: '0 0 15px rgba(255, 255, 255, 0.3)'
+                }}>
+                  ${source.price.toFixed(6)}
+                </div>
+                <div className="text-sm" style={{
+                  color: '#9ca3af',
+                  textShadow: '0 0 5px rgba(0, 212, 106, 0.1)'
+                }}>
+                  Volume: {source.volume.toLocaleString(undefined, {
+                    minimumFractionDigits: 2,
+                    maximumFractionDigits: 2
+                  })} ITC
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Info Section */}
+        <div className="mt-8 rounded-xl p-8" style={{
+          background: 'linear-gradient(135deg, rgba(0, 212, 106, 0.05) 0%, rgba(15, 20, 25, 0.8) 50%, rgba(0, 212, 106, 0.05) 100%)',
+          border: '2px solid rgba(0, 212, 106, 0.3)',
+          boxShadow: '0 0 40px rgba(0, 212, 106, 0.15), 0 0 80px rgba(0, 212, 106, 0.1)',
+          backdropFilter: 'blur(10px)'
+        }}>
+          <h2 className="text-2xl font-bold mb-4 bg-clip-text text-transparent" style={{
+            backgroundImage: 'linear-gradient(90deg, #00D46A 0%, #00ff88 50%, #00D46A 100%)',
+            backgroundSize: '200% 100%',
+            animation: 'shimmer 4s infinite',
+            textShadow: '0 0 20px rgba(0, 212, 106, 0.3)'
+          }}>
+            About Interchained (ITC)
+          </h2>
+          <p className="leading-relaxed" style={{
+            color: '#d1d5db',
+            textShadow: '0 0 5px rgba(0, 212, 106, 0.1)',
+            fontSize: '1.05rem',
+            lineHeight: '1.8'
+          }}>
+            Interchained (ITC) is the native cryptocurrency of the Interchained ecosystem, a decentralized 
+            blockchain platform designed for scalability and cross-chain interoperability. ITC powers 
+            transactions, smart contracts, and serves as the backbone for the Interchained Node Operators 
+            Protocol (INOP). With trading pairs across multiple exchanges including centralized platforms 
+            (Exbitron, Dex-Trade, Vindax, BitGoGet, indoex, bitstorage.finance), gaming platforms 
+            (GameXchange), and decentralized exchanges (PancakeSwap), ITC offers comprehensive liquidity 
+            and accessibility to users worldwide.
+          </p>
+        </div>
+      </div>
+      
+      <style jsx>{`
+        @keyframes shimmer {
+          0% {
+            background-position: 0% 50%;
+          }
+          50% {
+            background-position: 100% 50%;
+          }
+          100% {
+            background-position: 0% 50%;
+          }
+        }
+      `}</style>
+    </div>
+  );
+}

@@ -1,0 +1,207 @@
+{
+  "timestamp": "2025-10-29 19:53:20",
+  "total_tested": 25,
+  "working_count": 22,
+  "working_exchanges": [
+    "bitstamp",
+    "whitebit",
+    "poloniex",
+    "exmo",
+    "gemini",
+    "coinex",
+    "probit",
+    "kucoin",
+    "bitmart",
+    "bingx",
+    "mexc",
+    "ascendex",
+    "phemex",
+    "coinbase",
+    "okx",
+    "kraken",
+    "bitget",
+    "bitfinex",
+    "lbank",
+    "bitrue",
+    "gateio",
+    "xt"
+  ],
+  "details": [
+    {
+      "id": "bitstamp",
+      "name": "BITSTAMP",
+      "price": 110799.0,
+      "volume": 6.1673577,
+      "response_time_ms": 566.0,
+      "has_volume": true
+    },
+    {
+      "id": "whitebit",
+      "name": "WHITEBIT",
+      "price": 110646.55,
+      "volume": 5699.236058,
+      "response_time_ms": 890.0,
+      "has_volume": true
+    },
+    {
+      "id": "poloniex",
+      "name": "POLONIEX",
+      "price": 110702.28,
+      "volume": 3146.181168,
+      "response_time_ms": 1118.0,
+      "has_volume": true
+    },
+    {
+      "id": "exmo",
+      "name": "EXMO",
+      "price": 110585.0,
+      "volume": 179.96759414,
+      "response_time_ms": 1206.0,
+      "has_volume": true
+    },
+    {
+      "id": "gemini",
+      "name": "GEMINI",
+      "price": 110697.96,
+      "volume": 1.27226494,
+      "response_time_ms": 1228.0,
+      "has_volume": true
+    },
+    {
+      "id": "coinex",
+      "name": "COINEX",
+      "price": 110703.0,
+      "volume": 511.00546421,
+      "response_time_ms": 1251.0,
+      "has_volume": true
+    },
+    {
+      "id": "probit",
+      "name": "PROBIT",
+      "price": 110726.78,
+      "volume": 1768.81836209,
+      "response_time_ms": 1374.0,
+      "has_volume": true
+    },
+    {
+      "id": "kucoin",
+      "name": "KUCOIN",
+      "price": 110664.8,
+      "volume": 7983.271822608845,
+      "response_time_ms": 1445.0,
+      "has_volume": true
+    },
+    {
+      "id": "bitmart",
+      "name": "BITMART",
+      "price": 110643.77,
+      "volume": 7724.48228,
+      "response_time_ms": 1524.0,
+      "has_volume": true
+    },
+    {
+      "id": "bingx",
+      "name": "BINGX",
+      "price": 110726.77,
+      "volume": 2661.63,
+      "response_time_ms": 1662.0,
+      "has_volume": true
+    },
+    {
+      "id": "mexc",
+      "name": "MEXC",
+      "price": 110662.14,
+      "volume": 10211.49449919,
+      "response_time_ms": 1732.0,
+      "has_volume": true
+    },
+    {
+      "id": "ascendex",
+      "name": "ASCENDEX",
+      "price": 110703.29,
+      "volume": 5092.36233,
+      "response_time_ms": 1786.0,
+      "has_volume": true
+    },
+    {
+      "id": "phemex",
+      "name": "PHEMEX",
+      "price": 110723.86,
+      "volume": 2135.842541,
+      "response_time_ms": 1993.0,
+      "has_volume": true
+    },
+    {
+      "id": "coinbase",
+      "name": "COINBASE",
+      "price": 110658.86,
+      "volume": null,
+      "response_time_ms": 2020.0,
+      "has_volume": false
+    },
+    {
+      "id": "okx",
+      "name": "OKX",
+      "price": 110663.0,
+      "volume": 11593.01840457,
+      "response_time_ms": 2208.0,
+      "has_volume": true
+    },
+    {
+      "id": "kraken",
+      "name": "KRAKEN",
+      "price": 110760.0,
+      "volume": 75.11380516,
+      "response_time_ms": 2256.0,
+      "has_volume": true
+    },
+    {
+      "id": "bitget",
+      "name": "BITGET",
+      "price": 110653.96,
+      "volume": 3598.119664,
+      "response_time_ms": 2279.0,
+      "has_volume": true
+    },
+    {
+      "id": "bitfinex",
+      "name": "BITFINEX",
+      "price": 110700.0,
+      "volume": 877.70783509,
+      "response_time_ms": 2762.0,
+      "has_volume": true
+    },
+    {
+      "id": "lbank",
+      "name": "LBANK",
+      "price": 110681.57,
+      "volume": 10378.5717,
+      "response_time_ms": 3486.0,
+      "has_volume": true
+    },
+    {
+      "id": "bitrue",
+      "name": "BITRUE",
+      "price": 110726.78,
+      "volume": 23398.5703,
+      "response_time_ms": 3584.0,
+      "has_volume": true
+    },
+    {
+      "id": "gateio",
+      "name": "GATEIO",
+      "price": 110646.7,
+      "volume": 12774.337227,
+      "response_time_ms": 4482.0,
+      "has_volume": true
+    },
+    {
+      "id": "xt",
+      "name": "XT",
+      "price": 110726.79,
+      "volume": null,
+      "response_time_ms": 4547.0,
+      "has_volume": false
+    }
+  ]
+}

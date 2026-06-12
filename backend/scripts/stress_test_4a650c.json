@@ -1,0 +1,838 @@
+{
+  "backers": {
+    "st4a650c_001": {
+      "username": "st4a650c_001",
+      "email": "st4a650c_001@iFUND.test",
+      "password": "StressTest4a650c001!",
+      "display_name": "Quinn Novogratz",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMDEiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.WOBKArLUdD0WxTxxnefW0PB5QauC6UZpvF5cFqSTe0A",
+      "existed": false
+    },
+    "st4a650c_002": {
+      "username": "st4a650c_002",
+      "email": "st4a650c_002@iFUND.test",
+      "password": "StressTest4a650c002!",
+      "display_name": "Kate Saylor",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMDIiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.8v-FX4e_HuJdk2MoEFI335wrkM5rilNrcGhMcqc4vXc",
+      "existed": false
+    },
+    "st4a650c_003": {
+      "username": "st4a650c_003",
+      "email": "st4a650c_003@iFUND.test",
+      "password": "StressTest4a650c003!",
+      "display_name": "Uma Sun",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMDMiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.lluibBlYQqMWPqlGjVDgpfRNSAamHH-aI5SpfzKqK6U",
+      "existed": false
+    },
+    "st4a650c_004": {
+      "username": "st4a650c_004",
+      "email": "st4a650c_004@iFUND.test",
+      "password": "StressTest4a650c004!",
+      "display_name": "Ora Draper",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMDQiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.S0q6WmRmXYBJ0H9GVnQBVEU7RouoQ6_VkhHou8IINhw",
+      "existed": false
+    },
+    "st4a650c_005": {
+      "username": "st4a650c_005",
+      "email": "st4a650c_005@iFUND.test",
+      "password": "StressTest4a650c005!",
+      "display_name": "Kira Wu",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMDUiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.avnM9gAYLihJn8mcII4NYROBRF7LaFuRrHHbccGq3sA",
+      "existed": false
+    },
+    "st4a650c_006": {
+      "username": "st4a650c_006",
+      "email": "st4a650c_006@iFUND.test",
+      "password": "StressTest4a650c006!",
+      "display_name": "Hugo Larsen",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMDYiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.DtThQi9IOvXK4gZ-pLejt1ijJKv3Um1455SMR3SlIGY",
+      "existed": false
+    },
+    "st4a650c_007": {
+      "username": "st4a650c_007",
+      "email": "st4a650c_007@iFUND.test",
+      "password": "StressTest4a650c007!",
+      "display_name": "Elena Nakamoto",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMDciLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.12W07g32xtFvdZkK6E8ofvVg8GyyKGQZRpzJgzfyDSA",
+      "existed": false
+    },
+    "st4a650c_008": {
+      "username": "st4a650c_008",
+      "email": "st4a650c_008@iFUND.test",
+      "password": "StressTest4a650c008!",
+      "display_name": "Blake Wood",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMDgiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.gvRrCQdoXdcj_JoP1JCI0TA_mNb_FZULelVPQHw5wMo",
+      "existed": false
+    },
+    "st4a650c_009": {
+      "username": "st4a650c_009",
+      "email": "st4a650c_009@iFUND.test",
+      "password": "StressTest4a650c009!",
+      "display_name": "Frank Winklevoss",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMDkiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.Bbp-Md4CAyOVm7OUpYULsAvJAyvsOcf6EOi9ebmR16c",
+      "existed": false
+    },
+    "st4a650c_010": {
+      "username": "st4a650c_010",
+      "email": "st4a650c_010@iFUND.test",
+      "password": "StressTest4a650c010!",
+      "display_name": "Ora Larsen",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMTAiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.hUBsi8tvNLttb6CM80vKKgqVCZ4LvxVyEFGhqHHMBlk",
+      "existed": false
+    },
+    "st4a650c_011": {
+      "username": "st4a650c_011",
+      "email": "st4a650c_011@iFUND.test",
+      "password": "StressTest4a650c011!",
+      "display_name": "Elena Hayden",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMTEiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.siFzh1bW2z3_vxCdBxSy5zTj84C55FlsxhrJ8LAPqaE",
+      "existed": false
+    },
+    "st4a650c_012": {
+      "username": "st4a650c_012",
+      "email": "st4a650c_012@iFUND.test",
+      "password": "StressTest4a650c012!",
+      "display_name": "Wade Nakamoto",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMTIiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.32qAX4aYUuFImdBepRWUnu3LCZ_cXIp-iNSZ09zjGvo",
+      "existed": false
+    },
+    "st4a650c_013": {
+      "username": "st4a650c_013",
+      "email": "st4a650c_013@iFUND.test",
+      "password": "StressTest4a650c013!",
+      "display_name": "Tara Buterin",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMTMiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.1mlOYqXyxNWxBUZhohgAgSYvPF1f5HNwKmYaeSEaifQ",
+      "existed": false
+    },
+    "st4a650c_014": {
+      "username": "st4a650c_014",
+      "email": "st4a650c_014@iFUND.test",
+      "password": "StressTest4a650c014!",
+      "display_name": "Charlie Andre",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMTQiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.Byb4mNILcyAar9XtSbnDLcOlJRnhpeCvDUST6rs18z0",
+      "existed": false
+    },
+    "st4a650c_015": {
+      "username": "st4a650c_015",
+      "email": "st4a650c_015@iFUND.test",
+      "password": "StressTest4a650c015!",
+      "display_name": "Rae Andre",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMTUiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.Pg5Ha8RZ-3DXNkqt5OrNIB1Av4Vp3NM3Y8ayIhIY7QQ",
+      "existed": false
+    },
+    "st4a650c_016": {
+      "username": "st4a650c_016",
+      "email": "st4a650c_016@iFUND.test",
+      "password": "StressTest4a650c016!",
+      "display_name": "Hugo McCaleb",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMTYiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.AAr6fp-pcPdDX8dR1rKDHDhHSujCRLwuwpUzRC_jhNU",
+      "existed": false
+    },
+    "st4a650c_017": {
+      "username": "st4a650c_017",
+      "email": "st4a650c_017@iFUND.test",
+      "password": "StressTest4a650c017!",
+      "display_name": "Maya Branson",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMTciLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.fsn2I5NK2Y1JFOPgvRGXQWGUeyFm9HzAqy-v5vvAIJY",
+      "existed": false
+    },
+    "st4a650c_018": {
+      "username": "st4a650c_018",
+      "email": "st4a650c_018@iFUND.test",
+      "password": "StressTest4a650c018!",
+      "display_name": "Tara Wood",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMTgiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.uZXmpnIUV10ENaqEdMl59kY2GHOQbfJoFF_GgBh4dZ0",
+      "existed": false
+    },
+    "st4a650c_019": {
+      "username": "st4a650c_019",
+      "email": "st4a650c_019@iFUND.test",
+      "password": "StressTest4a650c019!",
+      "display_name": "Elena Wood",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMTkiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.dTciL1tjHOzNK1-oqhKQr5JKFM8oDWQvGJgIzFyaWJ0",
+      "existed": false
+    },
+    "st4a650c_020": {
+      "username": "st4a650c_020",
+      "email": "st4a650c_020@iFUND.test",
+      "password": "StressTest4a650c020!",
+      "display_name": "Bob Zhu",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMjAiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.niTiaa60zX8UWSb7TuqT2fJrNuZU4htpirkEf8Rdqtg",
+      "existed": false
+    },
+    "st4a650c_021": {
+      "username": "st4a650c_021",
+      "email": "st4a650c_021@iFUND.test",
+      "password": "StressTest4a650c021!",
+      "display_name": "Vera Armstrong",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMjEiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.PYmyEHKSs1uJdSxtxnUsQAUEp9PEQedwv1xwELz-EPw",
+      "existed": false
+    },
+    "st4a650c_022": {
+      "username": "st4a650c_022",
+      "email": "st4a650c_022@iFUND.test",
+      "password": "StressTest4a650c022!",
+      "display_name": "Quinn Wu",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMjIiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.hBjJaPam4qnTtLHbVStpPxgtZalauhqNpTdFLx_4Q7g",
+      "existed": false
+    },
+    "st4a650c_023": {
+      "username": "st4a650c_023",
+      "email": "st4a650c_023@iFUND.test",
+      "password": "StressTest4a650c023!",
+      "display_name": "Tina Winklevoss",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMjMiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.UqMHETMDTdAFS6-t50E94ept0ZQ5FchB5301JzOnVYU",
+      "existed": false
+    },
+    "st4a650c_024": {
+      "username": "st4a650c_024",
+      "email": "st4a650c_024@iFUND.test",
+      "password": "StressTest4a650c024!",
+      "display_name": "Wade Musk",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMjQiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.FbnbTmgPu6RctO-5-EKNCAcDGIS120Twb-FLUBfuqSI",
+      "existed": false
+    },
+    "st4a650c_025": {
+      "username": "st4a650c_025",
+      "email": "st4a650c_025@iFUND.test",
+      "password": "StressTest4a650c025!",
+      "display_name": "Victor Davies",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMjUiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.Mc34U5PoSjKY6xZVcRNea-_sc44E-Dq4jo5uM-tzebM",
+      "existed": false
+    },
+    "st4a650c_026": {
+      "username": "st4a650c_026",
+      "email": "st4a650c_026@iFUND.test",
+      "password": "StressTest4a650c026!",
+      "display_name": "Iris Dorsey",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMjYiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ._f_TCZKLPRN3ZZtMCsfGZ59d3Chk1nHt4ktnePizq6o",
+      "existed": false
+    },
+    "st4a650c_027": {
+      "username": "st4a650c_027",
+      "email": "st4a650c_027@iFUND.test",
+      "password": "StressTest4a650c027!",
+      "display_name": "Victor Wood",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMjciLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.UyRDlm_81tJZE0-jWIlinU9yJcBPVe4FmcqiXqgPUw0",
+      "existed": false
+    },
+    "st4a650c_028": {
+      "username": "st4a650c_028",
+      "email": "st4a650c_028@iFUND.test",
+      "password": "StressTest4a650c028!",
+      "display_name": "Cleo Dorsey",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMjgiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.a4XgWTCPNYxLIgz10DfeoZwNC1zF7zTBozfuVc3ZSR8",
+      "existed": false
+    },
+    "st4a650c_029": {
+      "username": "st4a650c_029",
+      "email": "st4a650c_029@iFUND.test",
+      "password": "StressTest4a650c029!",
+      "display_name": "Yara Cuban",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMjkiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.xYuxuNfhIDu4TId0ei5WXKZ08SfuwQSZR7D7AhU1Uyw",
+      "existed": false
+    },
+    "st4a650c_030": {
+      "username": "st4a650c_030",
+      "email": "st4a650c_030@iFUND.test",
+      "password": "StressTest4a650c030!",
+      "display_name": "Xavier Davies",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMzAiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.4tpWEm9C3W4Eo5B-p_TjCFRQqpaETTzGEKyM4hN3oIM",
+      "existed": false
+    },
+    "st4a650c_031": {
+      "username": "st4a650c_031",
+      "email": "st4a650c_031@iFUND.test",
+      "password": "StressTest4a650c031!",
+      "display_name": "Hugo Sun",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMzEiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.XUNqkUPlPtxzsPHSXeSqbX9PkM4vf8-pYZIeHThuo8U",
+      "existed": false
+    },
+    "st4a650c_032": {
+      "username": "st4a650c_032",
+      "email": "st4a650c_032@iFUND.test",
+      "password": "StressTest4a650c032!",
+      "display_name": "Elena Dorsey",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMzIiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.JwS0ky6vgPb2zzV_4bPD3GBy7sUc8IHX7bhKQ27ZKtQ",
+      "existed": false
+    },
+    "st4a650c_033": {
+      "username": "st4a650c_033",
+      "email": "st4a650c_033@iFUND.test",
+      "password": "StressTest4a650c033!",
+      "display_name": "Zack Musk",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMzMiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.CG86X8YRvTkVW_8kB40yVeEegt3Z6j9RqyKLgRehSAI",
+      "existed": false
+    },
+    "st4a650c_034": {
+      "username": "st4a650c_034",
+      "email": "st4a650c_034@iFUND.test",
+      "password": "StressTest4a650c034!",
+      "display_name": "Iris Armstrong",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMzQiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.AuF-HqVDVuUEFq-Ph00lBe92ZDxG9oC-dAo8bdqIEJg",
+      "existed": false
+    },
+    "st4a650c_035": {
+      "username": "st4a650c_035",
+      "email": "st4a650c_035@iFUND.test",
+      "password": "StressTest4a650c035!",
+      "display_name": "Jack Davies",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMzUiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.jJIleO3Xg33ehIwbR9O419wMgeowhDPUSpVmd5XiTfY",
+      "existed": false
+    },
+    "st4a650c_036": {
+      "username": "st4a650c_036",
+      "email": "st4a650c_036@iFUND.test",
+      "password": "StressTest4a650c036!",
+      "display_name": "Vera Novogratz",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMzYiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.mCFszy9XHZ_2O6mK_VQHfDSiCrMBDeCZu1Yt5OJPOto",
+      "existed": false
+    },
+    "st4a650c_037": {
+      "username": "st4a650c_037",
+      "email": "st4a650c_037@iFUND.test",
+      "password": "StressTest4a650c037!",
+      "display_name": "Wendy Cuban",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMzciLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.bwWMu_0PW95GohSbv-_Ph2crCcLImnI_CbnpncauX5M",
+      "existed": false
+    },
+    "st4a650c_038": {
+      "username": "st4a650c_038",
+      "email": "st4a650c_038@iFUND.test",
+      "password": "StressTest4a650c038!",
+      "display_name": "Hugo Branson",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMzgiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.bynzZBovh2w6emc_Hy7g-_10nmrmceaCDvCyI3Dzi20",
+      "existed": false
+    },
+    "st4a650c_039": {
+      "username": "st4a650c_039",
+      "email": "st4a650c_039@iFUND.test",
+      "password": "StressTest4a650c039!",
+      "display_name": "Blake Kwon",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wMzkiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.EvdxkRUFvQ889XABV8BrUnWn477UJpieMDRaVm36i_4",
+      "existed": false
+    },
+    "st4a650c_040": {
+      "username": "st4a650c_040",
+      "email": "st4a650c_040@iFUND.test",
+      "password": "StressTest4a650c040!",
+      "display_name": "Mia Dorsey",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNDAiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.NGGVjtU-JnPrUC2HiB4jMP5QaMi2RyaYW40Gd0SuExU",
+      "existed": false
+    },
+    "st4a650c_041": {
+      "username": "st4a650c_041",
+      "email": "st4a650c_041@iFUND.test",
+      "password": "StressTest4a650c041!",
+      "display_name": "Kira Andre",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNDEiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.UdbLVCjSZ4wmFMDttdTGc9u6hEHa53BwJMTh6ZFZBGA",
+      "existed": false
+    },
+    "st4a650c_042": {
+      "username": "st4a650c_042",
+      "email": "st4a650c_042@iFUND.test",
+      "password": "StressTest4a650c042!",
+      "display_name": "Cleo Sun",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNDIiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.jjL18KT_nd8XoXOYWnAnv2vLIZOlWOuZWdzu7Qlgmz4",
+      "existed": false
+    },
+    "st4a650c_043": {
+      "username": "st4a650c_043",
+      "email": "st4a650c_043@iFUND.test",
+      "password": "StressTest4a650c043!",
+      "display_name": "Tina Dorsey",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNDMiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.EMI2EU2fFZW0tyzmYvpObLdBe2sTLKi2APKY2hrZyh4",
+      "existed": false
+    },
+    "st4a650c_044": {
+      "username": "st4a650c_044",
+      "email": "st4a650c_044@iFUND.test",
+      "password": "StressTest4a650c044!",
+      "display_name": "Ruby Winklevoss",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNDQiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.Rr0RU47iBO3z-zqlpyp9M76xdG6bQIy0yraVws6_ZVo",
+      "existed": false
+    },
+    "st4a650c_045": {
+      "username": "st4a650c_045",
+      "email": "st4a650c_045@iFUND.test",
+      "password": "StressTest4a650c045!",
+      "display_name": "Peter Armstrong",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNDUiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.o4qh2xOgJ6Ttk-0hfqGEpmeBPt6Et3tica1-ELJ5ktk",
+      "existed": false
+    },
+    "st4a650c_046": {
+      "username": "st4a650c_046",
+      "email": "st4a650c_046@iFUND.test",
+      "password": "StressTest4a650c046!",
+      "display_name": "Elena Wood",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNDYiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.7LBv45oD7i9yzoL5vetRVXBoah8VKkr-dAS0tlaUfb4",
+      "existed": false
+    },
+    "st4a650c_047": {
+      "username": "st4a650c_047",
+      "email": "st4a650c_047@iFUND.test",
+      "password": "StressTest4a650c047!",
+      "display_name": "Gina Armstrong",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNDciLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.MZGcbfHi5sp66ma40POVCd5-hrrmHh5zerCh6ImtG_4",
+      "existed": false
+    },
+    "st4a650c_048": {
+      "username": "st4a650c_048",
+      "email": "st4a650c_048@iFUND.test",
+      "password": "StressTest4a650c048!",
+      "display_name": "Mia Andre",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNDgiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.AE19qW0_IXxK7oNPq9XEk3cbGmlOtVa_22HtgbnXCSY",
+      "existed": false
+    },
+    "st4a650c_049": {
+      "username": "st4a650c_049",
+      "email": "st4a650c_049@iFUND.test",
+      "password": "StressTest4a650c049!",
+      "display_name": "Henry Hoskinson",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNDkiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.eHkKq38FDBA9WeMeL8Kk9ZcnA-SBZJ6Uec-krPsn-n8",
+      "existed": false
+    },
+    "st4a650c_050": {
+      "username": "st4a650c_050",
+      "email": "st4a650c_050@iFUND.test",
+      "password": "StressTest4a650c050!",
+      "display_name": "Cleo Dorsey",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNTAiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.KFAaXoaWcQ4rxGAslHXaifstcAMYlJ0zSlEQjGOoa8M",
+      "existed": false
+    },
+    "st4a650c_051": {
+      "username": "st4a650c_051",
+      "email": "st4a650c_051@iFUND.test",
+      "password": "StressTest4a650c051!",
+      "display_name": "Sam McCaleb",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNTEiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.ApKfy6D2oBN7b-E3oXXnqt-tOF19Bs76a88QYZCcUrA",
+      "existed": false
+    },
+    "st4a650c_052": {
+      "username": "st4a650c_052",
+      "email": "st4a650c_052@iFUND.test",
+      "password": "StressTest4a650c052!",
+      "display_name": "Yara Silbert",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNTIiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.nW0mV0Nm9eD5vFEa-ssvCdT_x4jqDCa0xxBk_hbihKc",
+      "existed": false
+    },
+    "st4a650c_053": {
+      "username": "st4a650c_053",
+      "email": "st4a650c_053@iFUND.test",
+      "password": "StressTest4a650c053!",
+      "display_name": "Sean Hayden",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNTMiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.KfDnVoURN4f2aKrpWuD2D_AU_hspJPJNSbAWmNt27fI",
+      "existed": false
+    },
+    "st4a650c_054": {
+      "username": "st4a650c_054",
+      "email": "st4a650c_054@iFUND.test",
+      "password": "StressTest4a650c054!",
+      "display_name": "Rae Hoskinson",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNTQiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.VfRZt5jRvSFQxwm-8LOxiyFCdMB_-R6NyAC3hGiIvvs",
+      "existed": false
+    },
+    "st4a650c_055": {
+      "username": "st4a650c_055",
+      "email": "st4a650c_055@iFUND.test",
+      "password": "StressTest4a650c055!",
+      "display_name": "Gina Armstrong",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNTUiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.h6hrnQetBnyoCXM3vvQ_CTd4pY6rt7IS82PSyA0UmyI",
+      "existed": false
+    },
+    "st4a650c_056": {
+      "username": "st4a650c_056",
+      "email": "st4a650c_056@iFUND.test",
+      "password": "StressTest4a650c056!",
+      "display_name": "Eve Winklevoss",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNTYiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.D4qc8SyE5z2xdQbb038sNRmHswyC2eDCloXI8RmL1Z0",
+      "existed": false
+    },
+    "st4a650c_057": {
+      "username": "st4a650c_057",
+      "email": "st4a650c_057@iFUND.test",
+      "password": "StressTest4a650c057!",
+      "display_name": "Jules Zhao",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNTciLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.EPVWoe7C2_ujt7MqmUjTZNYHhjY7k0SJn5RimIrUGK0",
+      "existed": false
+    },
+    "st4a650c_058": {
+      "username": "st4a650c_058",
+      "email": "st4a650c_058@iFUND.test",
+      "password": "StressTest4a650c058!",
+      "display_name": "Quinn Lee",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNTgiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.syKA6d6fQK4ipxGzhPCSWw9p6ayJGFxuIwVm1iK1sHc",
+      "existed": false
+    },
+    "st4a650c_059": {
+      "username": "st4a650c_059",
+      "email": "st4a650c_059@iFUND.test",
+      "password": "StressTest4a650c059!",
+      "display_name": "Ruby Musk",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNTkiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.8cwnjYLeNeD-obZUKal2Qtgm0E-rfTO7uxUJO41zqWw",
+      "existed": false
+    },
+    "st4a650c_060": {
+      "username": "st4a650c_060",
+      "email": "st4a650c_060@iFUND.test",
+      "password": "StressTest4a650c060!",
+      "display_name": "Elena Davies",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNjAiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.crJ4GoExHzTpy6ESHO5MkovnEJ2_489XfETdcmfqfWY",
+      "existed": false
+    },
+    "st4a650c_061": {
+      "username": "st4a650c_061",
+      "email": "st4a650c_061@iFUND.test",
+      "password": "StressTest4a650c061!",
+      "display_name": "Derek Wu",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNjEiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.kK2GNQmmVc6AmG8w5lk9RT2sFZBxf1qT2_3fE6T-FVE",
+      "existed": false
+    },
+    "st4a650c_062": {
+      "username": "st4a650c_062",
+      "email": "st4a650c_062@iFUND.test",
+      "password": "StressTest4a650c062!",
+      "display_name": "Derek Buterin",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNjIiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.XrqmairFoxHj_Zepu_U6b9CZq70E8JqBbAAnhWpy3RA",
+      "existed": false
+    },
+    "st4a650c_063": {
+      "username": "st4a650c_063",
+      "email": "st4a650c_063@iFUND.test",
+      "password": "StressTest4a650c063!",
+      "display_name": "Tara Draper",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNjMiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.PzQs6w4IYgjtH4tb9oDKr9HHx2STmS3jui37ulQO_vI",
+      "existed": false
+    },
+    "st4a650c_064": {
+      "username": "st4a650c_064",
+      "email": "st4a650c_064@iFUND.test",
+      "password": "StressTest4a650c064!",
+      "display_name": "Aria Larsen",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNjQiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.nBkjbocdjGRdqD9vF_QLNSsMerHSBd_mMYmIDPjDXMo",
+      "existed": false
+    },
+    "st4a650c_065": {
+      "username": "st4a650c_065",
+      "email": "st4a650c_065@iFUND.test",
+      "password": "StressTest4a650c065!",
+      "display_name": "Charlie Larsen",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNjUiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.fq3mops7azjZhO9Mg8zX32-V2jI62q1RNdFWxgT2n9k",
+      "existed": false
+    },
+    "st4a650c_066": {
+      "username": "st4a650c_066",
+      "email": "st4a650c_066@iFUND.test",
+      "password": "StressTest4a650c066!",
+      "display_name": "Grace Zhu",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNjYiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.vaCByjrNqvfIGCFyXSEKB-J6TtHUf51Of49BXw23lZo",
+      "existed": false
+    },
+    "st4a650c_067": {
+      "username": "st4a650c_067",
+      "email": "st4a650c_067@iFUND.test",
+      "password": "StressTest4a650c067!",
+      "display_name": "Uri Wood",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNjciLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.GDpV-elZ5MjR-GXBRcXnRGMTKO_wTtZDWxnJ131GBDA",
+      "existed": false
+    },
+    "st4a650c_068": {
+      "username": "st4a650c_068",
+      "email": "st4a650c_068@iFUND.test",
+      "password": "StressTest4a650c068!",
+      "display_name": "Uma Zhu",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNjgiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.itTwvk5aZskwWJEDCyWB0fH8irNR0O2tv-SCaELfSAE",
+      "existed": false
+    },
+    "st4a650c_069": {
+      "username": "st4a650c_069",
+      "email": "st4a650c_069@iFUND.test",
+      "password": "StressTest4a650c069!",
+      "display_name": "Diana Wu",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNjkiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.hjrMjU4Bzkcz4L7xiH4QtREsyh8akQPDlQHXWnUz6qs",
+      "existed": false
+    },
+    "st4a650c_070": {
+      "username": "st4a650c_070",
+      "email": "st4a650c_070@iFUND.test",
+      "password": "StressTest4a650c070!",
+      "display_name": "Victor Musk",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNzAiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.HOh_giTYMx9TcS0hrljPzge4PeBu844QoD_NfWxlyf8",
+      "existed": false
+    },
+    "st4a650c_071": {
+      "username": "st4a650c_071",
+      "email": "st4a650c_071@iFUND.test",
+      "password": "StressTest4a650c071!",
+      "display_name": "Frank Cuban",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNzEiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.jorQA-DUdQIg3QiEtqJPUEmxYcFh4iDUbUQDFrmPGjE",
+      "existed": false
+    },
+    "st4a650c_072": {
+      "username": "st4a650c_072",
+      "email": "st4a650c_072@iFUND.test",
+      "password": "StressTest4a650c072!",
+      "display_name": "Gina Larsen",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNzIiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ._TOg0ShKjhu5ijiduKsINuWrJRiML24g8R-pWHi0ruY",
+      "existed": false
+    },
+    "st4a650c_073": {
+      "username": "st4a650c_073",
+      "email": "st4a650c_073@iFUND.test",
+      "password": "StressTest4a650c073!",
+      "display_name": "Jack Cuban",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNzMiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.Fwbdoi_PzRYJNEDGsl9BQKyBEkfx8ZOiM_BuP8oBXwA",
+      "existed": false
+    },
+    "st4a650c_074": {
+      "username": "st4a650c_074",
+      "email": "st4a650c_074@iFUND.test",
+      "password": "StressTest4a650c074!",
+      "display_name": "Peter Cuban",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNzQiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.0di3VgbvF08AvfYOD_s6LzwJwXswx93HyXR4CQRCmy0",
+      "existed": false
+    },
+    "st4a650c_075": {
+      "username": "st4a650c_075",
+      "email": "st4a650c_075@iFUND.test",
+      "password": "StressTest4a650c075!",
+      "display_name": "Diana Novogratz",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNzUiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.TvMq0RBIRkZLrbXCA-3Y0EtPNqRBpE6-ZfrrSWIpD3w",
+      "existed": false
+    },
+    "st4a650c_076": {
+      "username": "st4a650c_076",
+      "email": "st4a650c_076@iFUND.test",
+      "password": "StressTest4a650c076!",
+      "display_name": "Mia Larsen",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNzYiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.71QCHVbuAxeJJ6KmUK_QwKDityfPF6-i3piTe9YmQ_c",
+      "existed": false
+    },
+    "st4a650c_077": {
+      "username": "st4a650c_077",
+      "email": "st4a650c_077@iFUND.test",
+      "password": "StressTest4a650c077!",
+      "display_name": "Zack Dorsey",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNzciLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.qvB2qoEzfbAfpXVElXgri8J5T0vG0Dlc37koekndIUk",
+      "existed": false
+    },
+    "st4a650c_078": {
+      "username": "st4a650c_078",
+      "email": "st4a650c_078@iFUND.test",
+      "password": "StressTest4a650c078!",
+      "display_name": "Tara Hayden",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNzgiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.Qw3f98pyiE1hWl7ErjteoFL3ypQOta5G3zsdPoqFMwA",
+      "existed": false
+    },
+    "st4a650c_079": {
+      "username": "st4a650c_079",
+      "email": "st4a650c_079@iFUND.test",
+      "password": "StressTest4a650c079!",
+      "display_name": "Iris Wood",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wNzkiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.WVJwLiWUG8nEgRWlKwtEKwHb9z96pKEgeYC93nSjnzA",
+      "existed": false
+    },
+    "st4a650c_080": {
+      "username": "st4a650c_080",
+      "email": "st4a650c_080@iFUND.test",
+      "password": "StressTest4a650c080!",
+      "display_name": "Uri Musk",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wODAiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.8y4IPDu006Qp7FoUTkseYt_ZmBi2_9UBYnUdNjq5uiw",
+      "existed": false
+    },
+    "st4a650c_081": {
+      "username": "st4a650c_081",
+      "email": "st4a650c_081@iFUND.test",
+      "password": "StressTest4a650c081!",
+      "display_name": "Sean Sun",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wODEiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.HYLxPghS9dsukoHM3d3AYOT5hN59_-12h2BlbKbCt3M",
+      "existed": false
+    },
+    "st4a650c_082": {
+      "username": "st4a650c_082",
+      "email": "st4a650c_082@iFUND.test",
+      "password": "StressTest4a650c082!",
+      "display_name": "Elena Lee",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wODIiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.9qxTlPNJ7NW9lGz0crxcb9a8sz8CKYkwIXHQlDsKl-U",
+      "existed": false
+    },
+    "st4a650c_083": {
+      "username": "st4a650c_083",
+      "email": "st4a650c_083@iFUND.test",
+      "password": "StressTest4a650c083!",
+      "display_name": "Kate Lee",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wODMiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.jOM7jyYcT5uSTdDS1zO11qALhumCMrO53OhFqjIL-YM",
+      "existed": false
+    },
+    "st4a650c_084": {
+      "username": "st4a650c_084",
+      "email": "st4a650c_084@iFUND.test",
+      "password": "StressTest4a650c084!",
+      "display_name": "Yuki Sun",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wODQiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.evOU4dNkDAou60p_EQjg-Xow6UYXLAELaFWEGS6hI7g",
+      "existed": false
+    },
+    "st4a650c_085": {
+      "username": "st4a650c_085",
+      "email": "st4a650c_085@iFUND.test",
+      "password": "StressTest4a650c085!",
+      "display_name": "Uri Kwon",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wODUiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.NTOg4kIhgldSW7Rkyr6yXd1EVTXmBoAJiaR-oEtOvJU",
+      "existed": false
+    },
+    "st4a650c_086": {
+      "username": "st4a650c_086",
+      "email": "st4a650c_086@iFUND.test",
+      "password": "StressTest4a650c086!",
+      "display_name": "Paul Wu",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wODYiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.-vNvFI9iTSW55iGsmSLffer-ngME4l_7I4SmGrwDDsw",
+      "existed": false
+    },
+    "st4a650c_087": {
+      "username": "st4a650c_087",
+      "email": "st4a650c_087@iFUND.test",
+      "password": "StressTest4a650c087!",
+      "display_name": "Alice Zhu",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wODciLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.aJnTguxpnc2hb-BCRQuaBwr58ceRwJFkc2ZNwel3oTs",
+      "existed": false
+    },
+    "st4a650c_088": {
+      "username": "st4a650c_088",
+      "email": "st4a650c_088@iFUND.test",
+      "password": "StressTest4a650c088!",
+      "display_name": "Uri Davies",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wODgiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.kwblL0EoQXbstJ-fDx75iUrL06Wif-uKZXPq4CTJm4k",
+      "existed": false
+    },
+    "st4a650c_089": {
+      "username": "st4a650c_089",
+      "email": "st4a650c_089@iFUND.test",
+      "password": "StressTest4a650c089!",
+      "display_name": "Yara Draper",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wODkiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.cNMsKPXep6nFQ3alWGof8EBYNR6sONkYC-Nwe6vsCuA",
+      "existed": false
+    },
+    "st4a650c_090": {
+      "username": "st4a650c_090",
+      "email": "st4a650c_090@iFUND.test",
+      "password": "StressTest4a650c090!",
+      "display_name": "Lance Wu",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wOTAiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.2U6H5sr34KH5VF6RizJilHNrrTSOw5hVcNokG61kbrg",
+      "existed": false
+    },
+    "st4a650c_091": {
+      "username": "st4a650c_091",
+      "email": "st4a650c_091@iFUND.test",
+      "password": "StressTest4a650c091!",
+      "display_name": "Aria Andre",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wOTEiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.EkbLp1kOzf0amVThI6KxiiBHHKF2ZplBzgDotQiupjs",
+      "existed": false
+    },
+    "st4a650c_092": {
+      "username": "st4a650c_092",
+      "email": "st4a650c_092@iFUND.test",
+      "password": "StressTest4a650c092!",
+      "display_name": "Henry Buterin",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wOTIiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.U_TaJGHbiOQP_RZWIsxPAVC8PqiicXPbb5Z3A-WEzRI",
+      "existed": false
+    },
+    "st4a650c_093": {
+      "username": "st4a650c_093",
+      "email": "st4a650c_093@iFUND.test",
+      "password": "StressTest4a650c093!",
+      "display_name": "Sam Dorsey",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wOTMiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.LGccfW2zSPjOJtijcMlKFYMVR7TKEl8cQ1QQ_i6nNqU",
+      "existed": false
+    },
+    "st4a650c_094": {
+      "username": "st4a650c_094",
+      "email": "st4a650c_094@iFUND.test",
+      "password": "StressTest4a650c094!",
+      "display_name": "Nate Hoskinson",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wOTQiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.CaoS3SSlnb8h5xtNOT5e5fYocvStlmhfvXU1vYcep-k",
+      "existed": false
+    },
+    "st4a650c_095": {
+      "username": "st4a650c_095",
+      "email": "st4a650c_095@iFUND.test",
+      "password": "StressTest4a650c095!",
+      "display_name": "Jack McCaleb",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wOTUiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.cbP59PzEDA3ElC7WlzHiapHZDMbU9nZEeB_KKlrUE6Q",
+      "existed": false
+    },
+    "st4a650c_096": {
+      "username": "st4a650c_096",
+      "email": "st4a650c_096@iFUND.test",
+      "password": "StressTest4a650c096!",
+      "display_name": "Hugo Dorsey",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wOTYiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.gNPVvHPx_Q79xXfl_cSIkaM6q1fDmYwlEj4TJXg313o",
+      "existed": false
+    },
+    "st4a650c_097": {
+      "username": "st4a650c_097",
+      "email": "st4a650c_097@iFUND.test",
+      "password": "StressTest4a650c097!",
+      "display_name": "Xavier McCaleb",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wOTciLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.ZuPFsjtwNEESjqhfXGdhQi--yWg5wmyMM662Q5HJthw",
+      "existed": false
+    },
+    "st4a650c_098": {
+      "username": "st4a650c_098",
+      "email": "st4a650c_098@iFUND.test",
+      "password": "StressTest4a650c098!",
+      "display_name": "Olivia Novogratz",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wOTgiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.CjbRHtxjQk46Uh6UtNV9Kej5BsDgdaoDajkRhru3Rwg",
+      "existed": false
+    },
+    "st4a650c_099": {
+      "username": "st4a650c_099",
+      "email": "st4a650c_099@iFUND.test",
+      "password": "StressTest4a650c099!",
+      "display_name": "Tara Hoskinson",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18wOTkiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ._-ZssPWf6zWPfiY8uHEr8qogtlFfPzEbd0R21Nx5Wjc",
+      "existed": false
+    },
+    "st4a650c_100": {
+      "username": "st4a650c_100",
+      "email": "st4a650c_100@iFUND.test",
+      "password": "StressTest4a650c100!",
+      "display_name": "Wendy Dorsey",
+      "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdDRhNjUwY18xMDAiLCJyb2xlIjoic3VwZXJfYWRtaW4ifQ.ykjeTXPV7NPrDK6kE33b45-yUua3IwNf-r6WSufwgTw",
+      "existed": false
+    }
+  },
+  "projects": {
+    "itc-stress-4a650c-1": {
+      "success": true,
+      "project_id": "a4fa63a2-3853-4dd1-a567-bf6f9c220e1e",
+      "status": "upcoming",
+      "listing_deposit": 100.0,
+      "listing_deposit_currency": "iUSD",
+      "message": "Project created successfully! $100.00 iUSD listing deposit deducted. This will be refunded when your project reaches soft cap and finalizes."
+    },
+    "itc-stress-4a650c-2": {
+      "success": true,
+      "project_id": "d92c0231-deb4-4f6f-914d-cab1adeeb9b7",
+      "status": "upcoming",
+      "listing_deposit": 100.0,
+      "listing_deposit_currency": "iUSD",
+      "message": "Project created successfully! $100.00 iUSD listing deposit deducted. This will be refunded when your project reaches soft cap and finalizes."
+    },
+    "itc-stress-4a650c-3": {
+      "success": true,
+      "project_id": "22079d76-89ee-4c8c-83f5-36e883c5df7c",
+      "status": "upcoming",
+      "listing_deposit": 100.0,
+      "listing_deposit_currency": "iUSD",
+      "message": "Project created successfully! $100.00 iUSD listing deposit deducted. This will be refunded when your project reaches soft cap and finalizes."
+    },
+    "itc-stress-4a650c-4": {
+      "success": true,
+      "project_id": "8e32a488-59a5-41d6-9115-1cb8af0da40a",
+      "status": "upcoming",
+      "listing_deposit": 100.0,
+      "listing_deposit_currency": "iUSD",
+      "message": "Project created successfully! $100.00 iUSD listing deposit deducted. This will be refunded when your project reaches soft cap and finalizes."
+    }
+  }
+}

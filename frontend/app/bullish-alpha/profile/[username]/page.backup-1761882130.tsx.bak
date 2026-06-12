@@ -1,0 +1,764 @@
+'use client';
+
+import { useEffect, useState } from 'react';
+import { useParams, useRouter } from 'next/navigation';
+import Link from 'next/link';
+import { useAuth } from '@/app/news/context/AuthContext';
+import { TipButton } from '@/app/news/components/TipButton';
+import FollowButton from '@/app/news/components/FollowButton';
+import FollowersModal from '@/app/news/components/FollowersModal';
+import { 
+  User, MapPin, Link as LinkIcon, Calendar, TrendingUp, 
+  Eye, ThumbsUp, MessageCircle, DollarSign, Award, Settings,
+  Twitter, Github, Linkedin, Edit2, Lock, Unlock
+} from 'lucide-react';
+
+const API_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:8000';
+
+interface CreatorProfile {
+  username: string;
+  display_name: string;
+  bio: string;
+  avatar_url: string;
+  location: string;
+  website: string;
+  twitter: string;
+  github: string;
+  linkedin: string;
+  show_earnings: boolean;
+  role: string;
+  created_at: string;
+  post_count: number;
+  follower_count: number;
+  following_count: number;
+  total_earnings?: number;
+  balance?: number;
+}
+
+interface Post {
+  id: string;
+  title: string;
+  slug: string;
+  excerpt: string;
+  featured_image: string;
+  category: string;
+  created_at: string;
+  views: number;
+  likes: number;
+  dislikes: number;
+  comment_count: number;
+}
+
+export default function CreatorProfilePage() {
+  const params = useParams();
+  const router = useRouter();
+  const { user } = useAuth();
+  const username = params?.username as string;
+  
+  const [profile, setProfile] = useState<CreatorProfile | null>(null);
+  const [posts, setPosts] = useState<Post[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState('');
+  const [mounted, setMounted] = useState(false);
+  const [showFollowersModal, setShowFollowersModal] = useState(false);
+  const [followersModalTab, setFollowersModalTab] = useState<'followers' | 'following'>('followers');
+  
+  const isOwnProfile = user?.username === username;
+
+  useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  useEffect(() => {
+    if (username && mounted) {
+      fetchProfile();
+      fetchPosts();
+    }
+  }, [username, user, isOwnProfile, mounted]);
+
+  const fetchProfile = async () => {
+    try {
+      const token = localStorage.getItem('inews_token');
+      
+      const endpoint = isOwnProfile && token 
+        ? `${API_URL}/api/inews/profiles/${username}/own`
+        : `${API_URL}/api/inews/profiles/${username}`;
+      
+      const headers: HeadersInit = {};
+      if (isOwnProfile && token) {
+        headers['Authorization'] = `Bearer ${token}`;
+      }
+      
+      const response = await fetch(endpoint, { headers });
+      
+      if (response.ok) {
+        const data = await response.json();
+        setProfile(data);
+      } else {
+        setError('Creator not found');
+      }
+    } catch (err) {
+      setError('Failed to load profile');
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  const fetchPosts = async () => {
+    try {
+      const response = await fetch(`${API_URL}/api/inews/profiles/${username}/posts?limit=12`);
+      if (response.ok) {
+        const data = await response.json();
+        setPosts(data.posts);
+      }
+    } catch (err) {
+      console.error('Failed to load posts:', err);
+    }
+  };
+
+  const handleFollowChange = () => {
+    // Refresh profile to update follower counts
+    fetchProfile();
+  };
+
+  const openFollowersModal = (tab: 'followers' | 'following') => {
+    setFollowersModalTab(tab);
+    setShowFollowersModal(true);
+  };
+
+  if (loading) {
+    return (
+      <div style={{
+        minHeight: '100vh',
+        background: 'linear-gradient(135deg, #000 0%, #18181b 50%, #000 100%)',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center'
+      }}>
+        <div style={{ position: 'relative' }}>
+          <div style={{
+            width: '80px',
+            height: '80px',
+            border: '4px solid rgba(132, 204, 22, 0.2)',
+            borderTop: '4px solid #84cc16',
+            borderRadius: '50%',
+            animation: 'spin 1s linear infinite'
+          }}></div>
+          <div style={{
+            position: 'absolute',
+            inset: 0,
+            width: '80px',
+            height: '80px',
+            border: '4px solid rgba(239, 68, 68, 0.2)',
+            borderBottom: '4px solid #ef4444',
+            borderRadius: '50%',
+            animation: 'spinReverse 1.5s linear infinite'
+          }}></div>
+        </div>
+        <style>{`
+          @keyframes spin {
+            to { transform: rotate(360deg); }
+          }
+          @keyframes spinReverse {
+            to { transform: rotate(-360deg); }
+          }
+        `}</style>
+      </div>
+    );
+  }
+
+  if (error || !profile) {
+    return (
+      <div style={{
+        minHeight: '100vh',
+        background: 'linear-gradient(135deg, #000 0%, #18181b 50%, #000 100%)',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        padding: '16px'
+      }}>
+        <div style={{
+          backdropFilter: 'blur(16px)',
+          background: 'rgba(255, 255, 255, 0.05)',
+          border: '1px solid rgba(255, 255, 255, 0.1)',
+          borderRadius: '16px',
+          padding: '32px',
+          textAlign: 'center',
+          maxWidth: '448px'
+        }}>
+          <div style={{
+            width: '64px',
+            height: '64px',
+            background: 'linear-gradient(135deg, #ef4444 0%, #f97316 100%)',
+            borderRadius: '50%',
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            margin: '0 auto 16px'
+          }}>
+            <User style={{ width: '32px', height: '32px', color: 'white' }} />
+          </div>
+          <h1 style={{ fontSize: '24px', fontWeight: 'bold', color: 'white', marginBottom: '8px' }}>
+            Creator Not Found
+          </h1>
+          <p style={{ color: '#a1a1aa', marginBottom: '24px' }}>{error}</p>
+          <Link 
+            href="/news"
+            style={{
+              display: 'inline-block',
+              padding: '12px 24px',
+              background: 'linear-gradient(90deg, #84cc16 0%, #22c55e 100%)',
+              color: 'black',
+              fontWeight: 'bold',
+              borderRadius: '8px',
+              textDecoration: 'none'
+            }}
+          >
+            Back to News
+          </Link>
+        </div>
+      </div>
+    );
+  }
+
+  const joinDate = new Date(profile.created_at).toLocaleDateString('en-US', { 
+    month: 'short', 
+    year: 'numeric' 
+  });
+
+  return (
+    <div style={{
+      minHeight: '100vh',
+      background: 'linear-gradient(135deg, #000 0%, #18181b 50%, #000 100%)',
+      color: 'white'
+    }}>
+      {/* Navigation */}
+      <nav style={{
+        borderBottom: '1px solid rgba(255, 255, 255, 0.1)',
+        backdropFilter: 'blur(16px)',
+        background: 'rgba(0, 0, 0, 0.5)',
+        position: 'sticky',
+        top: 0,
+        zIndex: 40
+      }}>
+        <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '0 24px' }}>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', height: '64px' }}>
+            <Link href="/news" style={{ display: 'flex', alignItems: 'center', gap: '8px', textDecoration: 'none' }}>
+              <div style={{
+                width: '32px',
+                height: '32px',
+                background: 'linear-gradient(135deg, #a3e635 0%, #22c55e 100%)',
+                borderRadius: '8px',
+                display: 'flex',
+                alignItems: 'center',
+                justifyContent: 'center',
+                transition: 'transform 0.2s'
+              }}>
+                <span style={{ color: 'black', fontWeight: 'bold', fontSize: '14px' }}>iN</span>
+              </div>
+              <span style={{ fontWeight: 'bold', color: 'white' }}>iNEWS</span>
+            </Link>
+            
+            {isOwnProfile && (
+              <Link 
+                href="/news/settings"
+                style={{
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '8px',
+                  padding: '8px 16px',
+                  background: 'rgba(255, 255, 255, 0.05)',
+                  border: '1px solid rgba(255, 255, 255, 0.1)',
+                  borderRadius: '8px',
+                  textDecoration: 'none',
+                  color: 'white',
+                  transition: 'background 0.2s'
+                }}
+              >
+                <Settings style={{ width: '16px', height: '16px' }} />
+                <span style={{ display: 'none', '@media (min-width: 640px)': { display: 'inline' } }}>Settings</span>
+              </Link>
+            )}
+          </div>
+        </div>
+      </nav>
+
+      <div style={{ maxWidth: '1280px', margin: '0 auto', padding: '32px 24px' }}>
+        {/* EPIC Hero Section */}
+        <div style={{ position: 'relative', marginBottom: '32px', animation: 'fadeIn 0.8s ease-out' }}>
+          {/* Cover gradient */}
+          <div style={{
+            height: '256px',
+            background: 'linear-gradient(135deg, rgba(132, 204, 22, 0.2) 0%, rgba(239, 68, 68, 0.2) 50%, rgba(168, 85, 247, 0.2) 100%)',
+            borderRadius: '24px',
+            marginBottom: '-80px',
+            position: 'relative',
+            overflow: 'hidden'
+          }}>
+            <div style={{
+              position: 'absolute',
+              inset: 0,
+              backgroundImage: 'url(/grid.svg)',
+              opacity: 0.1
+            }}></div>
+            <div style={{
+              position: 'absolute',
+              inset: 0,
+              background: 'linear-gradient(to top, rgba(0,0,0,1) 0%, transparent 50%, transparent 100%)'
+            }}></div>
+          </div>
+
+          {/* Profile Card */}
+          <div style={{
+            position: 'relative',
+            backdropFilter: 'blur(16px)',
+            background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%)',
+            border: '1px solid rgba(255, 255, 255, 0.2)',
+            borderRadius: '16px',
+            padding: '32px',
+            boxShadow: '0 25px 50px -12px rgba(0, 0, 0, 0.5)'
+          }}>
+            <div style={{ display: 'flex', flexDirection: 'column', gap: '24px' }}>
+              {/* Avatar */}
+              <div style={{ position: 'relative', width: 'fit-content' }}>
+                <div style={{
+                  position: 'absolute',
+                  inset: '-4px',
+                  background: 'linear-gradient(90deg, #84cc16 0%, #ef4444 50%, #84cc16 100%)',
+                  borderRadius: '50%',
+                  filter: 'blur(8px)',
+                  opacity: 0.75,
+                  animation: 'pulse 2s ease-in-out infinite'
+                }}></div>
+                <div style={{
+                  position: 'relative',
+                  width: '128px',
+                  height: '128px',
+                  background: 'linear-gradient(135deg, #a3e635 0%, #22c55e 100%)',
+                  borderRadius: '50%',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  fontSize: '64px',
+                  fontWeight: 'bold',
+                  color: 'black',
+                  border: '4px solid black'
+                }}>
+                  {profile.avatar_url ? (
+                    <img src={profile.avatar_url} alt={profile.username} style={{ width: '100%', height: '100%', borderRadius: '50%', objectFit: 'cover' }} />
+                  ) : (
+                    profile.username[0].toUpperCase()
+                  )}
+                </div>
+              </div>
+
+              {/* Info */}
+              <div style={{ flex: 1 }}>
+                <div style={{ display: 'flex', alignItems: 'start', justifyContent: 'space-between', gap: '16px', marginBottom: '12px' }}>
+                  <div>
+                    <h1 style={{
+                      fontSize: '36px',
+                      fontWeight: 'bold',
+                      background: 'linear-gradient(90deg, white 0%, #a3e635 50%, white 100%)',
+                      WebkitBackgroundClip: 'text',
+                      WebkitTextFillColor: 'transparent',
+                      marginBottom: '4px'
+                    }}>
+                      {profile.display_name || profile.username}
+                    </h1>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '8px', color: '#a1a1aa' }}>
+                      <span>@{profile.username}</span>
+                      {profile.role === 'admin' && (
+                        <span style={{
+                          padding: '2px 8px',
+                          background: 'linear-gradient(90deg, #ef4444 0%, #f97316 100%)',
+                          color: 'white',
+                          fontSize: '12px',
+                          fontWeight: 'bold',
+                          borderRadius: '9999px'
+                        }}>
+                          ADMIN
+                        </span>
+                      )}
+                      {profile.show_earnings ? (
+                        <Unlock style={{ width: '16px', height: '16px', color: '#84cc16' }} title="Earnings Public" />
+                      ) : (
+                        <Lock style={{ width: '16px', height: '16px', color: '#71717a' }} title="Earnings Private" />
+                      )}
+                    </div>
+                  </div>
+                </div>
+
+                {profile.bio && (
+                  <p style={{ color: '#d4d4d8', marginBottom: '16px', maxWidth: '100%', lineHeight: '1.625' }}>
+                    {profile.bio}
+                  </p>
+                )}
+
+                {/* Meta Info */}
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '16px', fontSize: '14px', color: '#a1a1aa', marginBottom: '16px' }}>
+                  {profile.location && (
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
+                      <MapPin style={{ width: '16px', height: '16px' }} />
+                      <span>{profile.location}</span>
+                    </div>
+                  )}
+                  <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
+                    <Calendar style={{ width: '16px', height: '16px' }} />
+                    <span>Joined {joinDate}</span>
+                  </div>
+                </div>
+
+                {/* Social Links */}
+                {(profile.website || profile.twitter || profile.github || profile.linkedin) && (
+                  <div style={{ display: 'flex', gap: '12px' }}>
+                    {profile.website && (
+                      <a href={profile.website} target="_blank" rel="noopener noreferrer" style={{
+                        padding: '8px',
+                        background: 'rgba(255, 255, 255, 0.05)',
+                        border: '1px solid rgba(255, 255, 255, 0.1)',
+                        borderRadius: '8px',
+                        transition: 'all 0.2s',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center'
+                      }}>
+                        <LinkIcon style={{ width: '20px', height: '20px', color: '#a1a1aa' }} />
+                      </a>
+                    )}
+                    {profile.twitter && (
+                      <a href={`https://twitter.com/${profile.twitter}`} target="_blank" rel="noopener noreferrer" style={{
+                        padding: '8px',
+                        background: 'rgba(255, 255, 255, 0.05)',
+                        border: '1px solid rgba(255, 255, 255, 0.1)',
+                        borderRadius: '8px',
+                        transition: 'all 0.2s',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center'
+                      }}>
+                        <Twitter style={{ width: '20px', height: '20px', color: '#a1a1aa' }} />
+                      </a>
+                    )}
+                    {profile.github && (
+                      <a href={`https://github.com/${profile.github}`} target="_blank" rel="noopener noreferrer" style={{
+                        padding: '8px',
+                        background: 'rgba(255, 255, 255, 0.05)',
+                        border: '1px solid rgba(255, 255, 255, 0.1)',
+                        borderRadius: '8px',
+                        transition: 'all 0.2s',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center'
+                      }}>
+                        <Github style={{ width: '20px', height: '20px', color: '#a1a1aa' }} />
+                      </a>
+                    )}
+                    {profile.linkedin && (
+                      <a href={`https://linkedin.com/in/${profile.linkedin}`} target="_blank" rel="noopener noreferrer" style={{
+                        padding: '8px',
+                        background: 'rgba(255, 255, 255, 0.05)',
+                        border: '1px solid rgba(255, 255, 255, 0.1)',
+                        borderRadius: '8px',
+                        transition: 'all 0.2s',
+                        display: 'flex',
+                        alignItems: 'center',
+                        justifyContent: 'center'
+                      }}>
+                        <Linkedin style={{ width: '20px', height: '20px', color: '#a1a1aa' }} />
+                      </a>
+                    )}
+                  </div>
+                )}
+                
+                {/* Follow & Tip Buttons - Only show for other users */}
+                {!isOwnProfile && user && (
+                  <div style={{ marginTop: '16px', display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
+                    <FollowButton 
+                      targetUsername={profile.username} 
+                      onFollowChange={handleFollowChange}
+                    />
+                    <TipButton recipientUsername={profile.username} variant="profile" />
+                  </div>
+                )}
+              </div>
+            </div>
+          </div>
+        </div>
+
+        {/* EPIC Stats Grid */}
+        <div style={{
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))',
+          gap: '16px',
+          marginBottom: '32px',
+          animation: 'fadeInUp 0.6s ease-out 0.2s backwards'
+        }}>
+          {/* Posts */}
+          <div style={{
+            backdropFilter: 'blur(16px)',
+            background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%)',
+            border: '1px solid rgba(255, 255, 255, 0.1)',
+            borderRadius: '12px',
+            padding: '24px',
+            transition: 'all 0.3s'
+          }}>
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '8px' }}>
+              <Edit2 style={{ width: '20px', height: '20px', color: '#84cc16' }} />
+              <TrendingUp style={{ width: '16px', height: '16px', color: '#71717a' }} />
+            </div>
+            <div style={{ fontSize: '32px', fontWeight: 'bold', color: 'white', marginBottom: '4px' }}>{profile.post_count}</div>
+            <div style={{ fontSize: '14px', color: '#a1a1aa' }}>Posts</div>
+          </div>
+
+          {/* Followers */}
+          <div 
+            onClick={() => openFollowersModal('followers')}
+            style={{
+              backdropFilter: 'blur(16px)',
+              background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%)',
+              border: '1px solid rgba(255, 255, 255, 0.1)',
+              borderRadius: '12px',
+              padding: '24px',
+              transition: 'all 0.3s',
+              cursor: 'pointer'
+            }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.background = 'linear-gradient(135deg, rgba(167, 139, 250, 0.2) 0%, rgba(167, 139, 250, 0.1) 100%)';
+              e.currentTarget.style.transform = 'translateY(-4px)';
+              e.currentTarget.style.boxShadow = '0 10px 30px rgba(167, 139, 250, 0.3)';
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.background = 'linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%)';
+              e.currentTarget.style.transform = 'translateY(0)';
+              e.currentTarget.style.boxShadow = 'none';
+            }}
+          >
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '8px' }}>
+              <User style={{ width: '20px', height: '20px', color: '#a78bfa' }} />
+              <TrendingUp style={{ width: '16px', height: '16px', color: '#71717a' }} />
+            </div>
+            <div style={{ fontSize: '32px', fontWeight: 'bold', color: 'white', marginBottom: '4px' }}>{profile.follower_count}</div>
+            <div style={{ fontSize: '14px', color: '#a1a1aa' }}>Followers</div>
+          </div>
+
+          {/* Following */}
+          <div 
+            onClick={() => openFollowersModal('following')}
+            style={{
+              backdropFilter: 'blur(16px)',
+              background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%)',
+              border: '1px solid rgba(255, 255, 255, 0.1)',
+              borderRadius: '12px',
+              padding: '24px',
+              transition: 'all 0.3s',
+              cursor: 'pointer'
+            }}
+            onMouseEnter={(e) => {
+              e.currentTarget.style.background = 'linear-gradient(135deg, rgba(96, 165, 250, 0.2) 0%, rgba(96, 165, 250, 0.1) 100%)';
+              e.currentTarget.style.transform = 'translateY(-4px)';
+              e.currentTarget.style.boxShadow = '0 10px 30px rgba(96, 165, 250, 0.3)';
+            }}
+            onMouseLeave={(e) => {
+              e.currentTarget.style.background = 'linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%)';
+              e.currentTarget.style.transform = 'translateY(0)';
+              e.currentTarget.style.boxShadow = 'none';
+            }}
+          >
+            <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '8px' }}>
+              <User style={{ width: '20px', height: '20px', color: '#60a5fa' }} />
+              <TrendingUp style={{ width: '16px', height: '16px', color: '#71717a' }} />
+            </div>
+            <div style={{ fontSize: '32px', fontWeight: 'bold', color: 'white', marginBottom: '4px' }}>{profile.following_count}</div>
+            <div style={{ fontSize: '14px', color: '#a1a1aa' }}>Following</div>
+          </div>
+
+          {/* Earnings */}
+          {(profile.show_earnings || isOwnProfile) && profile.total_earnings !== undefined && (
+            <div style={{
+              backdropFilter: 'blur(16px)',
+              background: 'linear-gradient(135deg, rgba(132, 204, 22, 0.2) 0%, rgba(34, 197, 94, 0.1) 100%)',
+              border: '1px solid rgba(132, 204, 22, 0.3)',
+              borderRadius: '12px',
+              padding: '24px',
+              transition: 'all 0.3s',
+              position: 'relative',
+              overflow: 'hidden'
+            }}>
+              <div style={{
+                position: 'absolute',
+                inset: 0,
+                background: 'linear-gradient(135deg, rgba(132, 204, 22, 0.1) 0%, transparent 100%)',
+                opacity: 0
+              }}></div>
+              <div style={{ position: 'relative' }}>
+                <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '8px' }}>
+                  <DollarSign style={{ width: '20px', height: '20px', color: '#84cc16' }} />
+                  <Award style={{ width: '16px', height: '16px', color: '#84cc16' }} />
+                </div>
+                <div style={{
+                  fontSize: '32px',
+                  fontWeight: 'bold',
+                  background: 'linear-gradient(90deg, #a3e635 0%, #22c55e 100%)',
+                  WebkitBackgroundClip: 'text',
+                  WebkitTextFillColor: 'transparent',
+                  marginBottom: '4px'
+                }}>
+                  ${profile.total_earnings.toFixed(2)}
+                </div>
+                <div style={{ fontSize: '14px', color: 'rgba(132, 204, 22, 0.8)' }}>Total Earned</div>
+              </div>
+            </div>
+          )}
+        </div>
+
+        {/* Content Portfolio */}
+        <div>
+          <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', marginBottom: '24px' }}>
+            <h2 style={{
+              fontSize: '24px',
+              fontWeight: 'bold',
+              background: 'linear-gradient(90deg, white 0%, #a1a1aa 100%)',
+              WebkitBackgroundClip: 'text',
+              WebkitTextFillColor: 'transparent'
+            }}>
+              Latest Posts
+            </h2>
+            {posts.length > 0 && (
+              <span style={{ fontSize: '14px', color: '#a1a1aa' }}>{posts.length} articles</span>
+            )}
+          </div>
+
+          {posts.length === 0 ? (
+            <div style={{
+              backdropFilter: 'blur(16px)',
+              background: 'rgba(255, 255, 255, 0.05)',
+              border: '1px solid rgba(255, 255, 255, 0.1)',
+              borderRadius: '16px',
+              padding: '48px',
+              textAlign: 'center'
+            }}>
+              <Edit2 style={{ width: '48px', height: '48px', color: '#52525b', margin: '0 auto 16px' }} />
+              <p style={{ color: '#a1a1aa' }}>No posts yet</p>
+            </div>
+          ) : (
+            <div style={{
+              display: 'grid',
+              gridTemplateColumns: 'repeat(auto-fill, minmax(300px, 1fr))',
+              gap: '24px'
+            }}>
+              {posts.map((post, index) => (
+                <Link
+                  key={post.id}
+                  href={`/news/blog/${post.slug}`}
+                  style={{
+                    backdropFilter: 'blur(16px)',
+                    background: 'linear-gradient(135deg, rgba(255, 255, 255, 0.1) 0%, rgba(255, 255, 255, 0.05) 100%)',
+                    border: '1px solid rgba(255, 255, 255, 0.1)',
+                    borderRadius: '12px',
+                    overflow: 'hidden',
+                    transition: 'all 0.3s',
+                    textDecoration: 'none',
+                    display: 'block',
+                    animation: `fadeInUp 0.5s ease-out ${index * 0.1}s backwards`
+                  }}
+                >
+                  {post.featured_image && (
+                    <div style={{
+                      aspectRatio: '16/9',
+                      background: 'linear-gradient(135deg, rgba(132, 204, 22, 0.2) 0%, rgba(168, 85, 247, 0.2) 100%)',
+                      position: 'relative',
+                      overflow: 'hidden'
+                    }}>
+                      <img 
+                        src={post.featured_image} 
+                        alt={post.title}
+                        style={{ width: '100%', height: '100%', objectFit: 'cover' }}
+                      />
+                      <div style={{
+                        position: 'absolute',
+                        inset: 0,
+                        background: 'linear-gradient(to top, rgba(0,0,0,1) 0%, transparent 50%, transparent 100%)'
+                      }}></div>
+                      <div style={{ position: 'absolute', top: '12px', left: '12px' }}>
+                        <span style={{
+                          padding: '6px 12px',
+                          background: 'rgba(0, 0, 0, 0.8)',
+                          backdropFilter: 'blur(4px)',
+                          color: '#84cc16',
+                          fontSize: '12px',
+                          fontWeight: 'bold',
+                          borderRadius: '9999px',
+                          border: '1px solid rgba(132, 204, 22, 0.3)'
+                        }}>
+                          {post.category}
+                        </span>
+                      </div>
+                    </div>
+                  )}
+
+                  <div style={{ padding: '20px' }}>
+                    <h3 style={{ fontWeight: 'bold', color: 'white', marginBottom: '8px', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>
+                      {post.title}
+                    </h3>
+                    
+                    {post.excerpt && (
+                      <p style={{ fontSize: '14px', color: '#a1a1aa', marginBottom: '16px', display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>
+                        {post.excerpt}
+                      </p>
+                    )}
+
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '16px', fontSize: '12px', color: '#71717a' }}>
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
+                        <Eye style={{ width: '14px', height: '14px' }} />
+                        <span>{post.views}</span>
+                      </div>
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
+                        <ThumbsUp style={{ width: '14px', height: '14px' }} />
+                        <span>{post.likes}</span>
+                      </div>
+                      <div style={{ display: 'flex', alignItems: 'center', gap: '4px' }}>
+                        <MessageCircle style={{ width: '14px', height: '14px' }} />
+                        <span>{post.comment_count}</span>
+                      </div>
+                    </div>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          )}
+        </div>
+      </div>
+
+      {/* Followers/Following Modal */}
+      {showFollowersModal && (
+        <FollowersModal
+          username={username}
+          tab={followersModalTab}
+          onClose={() => setShowFollowersModal(false)}
+        />
+      )}
+
+      <style>{`
+        @keyframes fadeIn {
+          from { opacity: 0; }
+          to { opacity: 1; }
+        }
+        @keyframes fadeInUp {
+          from {
+            opacity: 0;
+            transform: translateY(30px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+        @keyframes pulse {
+          0%, 100% { opacity: 0.75; }
+          50% { opacity: 1; }
+        }
+      `}</style>
+    </div>
+  );
+}

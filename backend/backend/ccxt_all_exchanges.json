@@ -1,0 +1,679 @@
+{
+  "timestamp": "2025-10-29 19:58:25",
+  "total_tested": 106,
+  "total_working": 67,
+  "total_failed": 39,
+  "success_rate": "63.2%",
+  "working_exchanges": [
+    "arkham",
+    "ascendex",
+    "bequant",
+    "bigone",
+    "binanceus",
+    "bingx",
+    "bitbns",
+    "bitfinex",
+    "bitflyer",
+    "bitget",
+    "bithumb",
+    "bitmart",
+    "bitmex",
+    "bitopro",
+    "bitrue",
+    "bitso",
+    "bitstamp",
+    "bitteam",
+    "blockchaincom",
+    "btcmarkets",
+    "btcturk",
+    "cex",
+    "coinbase",
+    "coinbaseadvanced",
+    "coinbaseexchange",
+    "coincatch",
+    "coinex",
+    "coinmetro",
+    "coinsph",
+    "cryptocom",
+    "cryptomus",
+    "delta",
+    "deribit",
+    "digifinex",
+    "exmo",
+    "fmfwio",
+    "foxbit",
+    "gate",
+    "gateio",
+    "gemini",
+    "hashkey",
+    "hitbtc",
+    "hollaex",
+    "independentreserve",
+    "indodax",
+    "kraken",
+    "kucoin",
+    "latoken",
+    "lbank",
+    "luno",
+    "mexc",
+    "myokx",
+    "ndax",
+    "novadax",
+    "oceanex",
+    "okx",
+    "okxus",
+    "p2b",
+    "phemex",
+    "poloniex",
+    "probit",
+    "toobit",
+    "upbit",
+    "whitebit",
+    "xt",
+    "yobit",
+    "zonda"
+  ],
+  "working_details": [
+    {
+      "id": "arkham",
+      "symbol": "BTC/USDT",
+      "price": 110791.99,
+      "volume": 29.71577
+    },
+    {
+      "id": "ascendex",
+      "symbol": "BTC/USDT",
+      "price": 110795.14,
+      "volume": 5084.75087
+    },
+    {
+      "id": "bequant",
+      "symbol": "BTC/USDT",
+      "price": 110812.22,
+      "volume": 877.3246
+    },
+    {
+      "id": "bigone",
+      "symbol": "BTC/USDT",
+      "price": 110798.14,
+      "volume": 2457.510194
+    },
+    {
+      "id": "binanceus",
+      "symbol": "BTC/USDT",
+      "price": 110814.65,
+      "volume": 14.12677
+    },
+    {
+      "id": "bingx",
+      "symbol": "BTC/USDT",
+      "price": 110786.31,
+      "volume": 2667.04
+    },
+    {
+      "id": "bitbns",
+      "symbol": "BTC/USDT",
+      "price": 97999.0,
+      "volume": 0.00022533
+    },
+    {
+      "id": "bitfinex",
+      "symbol": "BTC/USDT",
+      "price": 110790.0,
+      "volume": 878.29855555
+    },
+    {
+      "id": "bitflyer",
+      "symbol": "BTC/USD",
+      "price": 110501.57,
+      "volume": 1.47881056
+    },
+    {
+      "id": "bitget",
+      "symbol": "BTC/USDT",
+      "price": 110731.67,
+      "volume": 3596.466061
+    },
+    {
+      "id": "bithumb",
+      "symbol": "BTC/USDT",
+      "price": 110865.0,
+      "volume": 25.829374
+    },
+    {
+      "id": "bitmart",
+      "symbol": "BTC/USDT",
+      "price": 110694.57,
+      "volume": 7724.78844
+    },
+    {
+      "id": "bitmex",
+      "symbol": "BTC/USDT",
+      "price": 110736.5,
+      "volume": 5.415349999999999
+    },
+    {
+      "id": "bitopro",
+      "symbol": "BTC/USDT",
+      "price": 110887.53,
+      "volume": 35.4104469
+    },
+    {
+      "id": "bitrue",
+      "symbol": "BTC/USDT",
+      "price": 110694.76,
+      "volume": 23418.4988
+    },
+    {
+      "id": "bitso",
+      "symbol": "BTC/USDT",
+      "price": 110832.0,
+      "volume": 9.35630981
+    },
+    {
+      "id": "bitstamp",
+      "symbol": "BTC/USDT",
+      "price": 110799.0,
+      "volume": 6.1673577
+    },
+    {
+      "id": "bitteam",
+      "symbol": "BTC/USDT",
+      "price": 114094.8313,
+      "volume": 0.00058415
+    },
+    {
+      "id": "blockchaincom",
+      "symbol": "BTC/USDT",
+      "price": 113000.0,
+      "volume": 0.00180676
+    },
+    {
+      "id": "btcmarkets",
+      "symbol": "BTC/USDT",
+      "price": 110000.0,
+      "volume": 0.0
+    },
+    {
+      "id": "btcturk",
+      "symbol": "BTC/USDT",
+      "price": 110747.0,
+      "volume": 31.92810057
+    },
+    {
+      "id": "cex",
+      "symbol": "BTC/USDT",
+      "price": 110724.6,
+      "volume": 20.26293382
+    },
+    {
+      "id": "coinbase",
+      "symbol": "BTC/USDT",
+      "price": 110691.65,
+      "volume": null
+    },
+    {
+      "id": "coinbaseadvanced",
+      "symbol": "BTC/USDT",
+      "price": 110691.65,
+      "volume": null
+    },
+    {
+      "id": "coinbaseexchange",
+      "symbol": "BTC/USDT",
+      "price": 110691.65,
+      "volume": 275.36658862
+    },
+    {
+      "id": "coincatch",
+      "symbol": "BTC/USDT",
+      "price": 110693.41,
+      "volume": 85.85591
+    },
+    {
+      "id": "coinex",
+      "symbol": "BTC/USDT",
+      "price": 110716.0,
+      "volume": 511.03335009
+    },
+    {
+      "id": "coinmetro",
+      "symbol": "BTC/USDT",
+      "price": 110697.8207941925,
+      "volume": 5.3337701973490015
+    },
+    {
+      "id": "coinsph",
+      "symbol": "BTC/USDT",
+      "price": 110696.7,
+      "volume": 1.6484496
+    },
+    {
+      "id": "cryptocom",
+      "symbol": "BTC/USDT",
+      "price": 110693.01,
+      "volume": 6326.8387
+    },
+    {
+      "id": "cryptomus",
+      "symbol": "BTC/USDT",
+      "price": 110695.3,
+      "volume": 2437.0785332871087
+    },
+    {
+      "id": "delta",
+      "symbol": "BTC/USDT",
+      "price": 110800.5,
+      "volume": 1.1235899999999996
+    },
+    {
+      "id": "deribit",
+      "symbol": "BTC/USDT",
+      "price": 110725.0,
+      "volume": null
+    },
+    {
+      "id": "digifinex",
+      "symbol": "BTC/USDT",
+      "price": 110715.97,
+      "volume": 10833.9381033
+    },
+    {
+      "id": "exmo",
+      "symbol": "BTC/USDT",
+      "price": 110651.0,
+      "volume": 180.16460609
+    },
+    {
+      "id": "fmfwio",
+      "symbol": "BTC/USDT",
+      "price": 110812.22,
+      "volume": 877.11763
+    },
+    {
+      "id": "foxbit",
+      "symbol": "BTC/USDT",
+      "price": 110699.0,
+      "volume": 0.68708821
+    },
+    {
+      "id": "gate",
+      "symbol": "BTC/USDT",
+      "price": 110715.6,
+      "volume": 12781.174281
+    },
+    {
+      "id": "gateio",
+      "symbol": "BTC/USDT",
+      "price": 110761.4,
+      "volume": 12781.695056
+    },
+    {
+      "id": "gemini",
+      "symbol": "BTC/USDT",
+      "price": 110743.74,
+      "volume": 1.27269665
+    },
+    {
+      "id": "hashkey",
+      "symbol": "BTC/USDT",
+      "price": 110680.21,
+      "volume": 0.23804
+    },
+    {
+      "id": "hitbtc",
+      "symbol": "BTC/USDT",
+      "price": 110812.22,
+      "volume": 877.11763
+    },
+    {
+      "id": "hollaex",
+      "symbol": "BTC/USDT",
+      "price": 110791.91,
+      "volume": 13.073
+    },
+    {
+      "id": "independentreserve",
+      "symbol": "BTC/USD",
+      "price": 111457.74,
+      "volume": 0.76767452
+    },
+    {
+      "id": "indodax",
+      "symbol": "BTC/USDT",
+      "price": 112085.999549,
+      "volume": 3.12680918
+    },
+    {
+      "id": "kraken",
+      "symbol": "BTC/USDT",
+      "price": 110734.8,
+      "volume": 75.00066212
+    },
+    {
+      "id": "kucoin",
+      "symbol": "BTC/USDT",
+      "price": 110704.5,
+      "volume": 7969.887400248845
+    },
+    {
+      "id": "latoken",
+      "symbol": "BTC/USDT",
+      "price": 110704.4,
+      "volume": 1912.3807261
+    },
+    {
+      "id": "lbank",
+      "symbol": "BTC/USDT",
+      "price": 110706.11,
+      "volume": 10380.4683
+    },
+    {
+      "id": "luno",
+      "symbol": "BTC/USDT",
+      "price": 110415.54,
+      "volume": 0.8033
+    },
+    {
+      "id": "mexc",
+      "symbol": "BTC/USDT",
+      "price": 110703.3,
+      "volume": 10193.99970592
+    },
+    {
+      "id": "myokx",
+      "symbol": "BTC/USDT",
+      "price": 110702.1,
+      "volume": 11574.04085066
+    },
+    {
+      "id": "ndax",
+      "symbol": "BTC/USDT",
+      "price": 29869.01,
+      "volume": 0.0
+    },
+    {
+      "id": "novadax",
+      "symbol": "BTC/USDT",
+      "price": 110704.75,
+      "volume": 24.289268
+    },
+    {
+      "id": "oceanex",
+      "symbol": "BTC/USDT",
+      "price": 110710.22,
+      "volume": 0.122299
+    },
+    {
+      "id": "okx",
+      "symbol": "BTC/USDT",
+      "price": 110694.5,
+      "volume": 11574.07928718
+    },
+    {
+      "id": "okxus",
+      "symbol": "BTC/USDT",
+      "price": 110694.5,
+      "volume": 11574.07928718
+    },
+    {
+      "id": "p2b",
+      "symbol": "BTC/USDT",
+      "price": 110700.01,
+      "volume": 4316.139605
+    },
+    {
+      "id": "phemex",
+      "symbol": "BTC/USDT",
+      "price": 110700.0,
+      "volume": 2133.693742
+    },
+    {
+      "id": "poloniex",
+      "symbol": "BTC/USDT",
+      "price": 110709.89,
+      "volume": 3139.677976
+    },
+    {
+      "id": "probit",
+      "symbol": "BTC/USDT",
+      "price": 110700.0,
+      "volume": 1768.98369009
+    },
+    {
+      "id": "toobit",
+      "symbol": "BTC/USDT",
+      "price": 110651.67,
+      "volume": 18886.479638
+    },
+    {
+      "id": "upbit",
+      "symbol": "BTC/USDT",
+      "price": 111084.03,
+      "volume": 4.3161783
+    },
+    {
+      "id": "whitebit",
+      "symbol": "BTC/USDT",
+      "price": 110683.48,
+      "volume": 5701.125807
+    },
+    {
+      "id": "xt",
+      "symbol": "BTC/USDT",
+      "price": 110652.23,
+      "volume": null
+    },
+    {
+      "id": "yobit",
+      "symbol": "BTC/USDT",
+      "price": 111624.34633654,
+      "volume": 0.17480215
+    },
+    {
+      "id": "zonda",
+      "symbol": "BTC/USD",
+      "price": 113055.0,
+      "volume": null
+    }
+  ],
+  "failed_exchanges": [
+    "alpaca",
+    "apex",
+    "backpack",
+    "binance",
+    "binancecoinm",
+    "binanceusdm",
+    "bit2c",
+    "bitbank",
+    "bittrade",
+    "bitvavo",
+    "blofin",
+    "btcalpha",
+    "btcbox",
+    "bybit",
+    "coinbaseinternational",
+    "coincheck",
+    "coinmate",
+    "coinone",
+    "coinspot",
+    "defx",
+    "derive",
+    "hibachi",
+    "htx",
+    "huobi",
+    "hyperliquid",
+    "krakenfutures",
+    "kucoinfutures",
+    "mercado",
+    "modetrade",
+    "onetrading",
+    "oxfun",
+    "paradex",
+    "paymium",
+    "timex",
+    "tokocrypto",
+    "wavesexchange",
+    "woo",
+    "woofipro",
+    "zaif"
+  ],
+  "failed_details": [
+    {
+      "id": "alpaca",
+      "reason": "No price data"
+    },
+    {
+      "id": "apex",
+      "reason": "No price data"
+    },
+    {
+      "id": "backpack",
+      "reason": "No price data"
+    },
+    {
+      "id": "binance",
+      "reason": "No price data"
+    },
+    {
+      "id": "binancecoinm",
+      "reason": "No price data"
+    },
+    {
+      "id": "binanceusdm",
+      "reason": "No price data"
+    },
+    {
+      "id": "bit2c",
+      "reason": "No price data"
+    },
+    {
+      "id": "bitbank",
+      "reason": "No price data"
+    },
+    {
+      "id": "bittrade",
+      "reason": "No price data"
+    },
+    {
+      "id": "bitvavo",
+      "reason": "No price data"
+    },
+    {
+      "id": "blofin",
+      "reason": "No price data"
+    },
+    {
+      "id": "btcalpha",
+      "reason": "No price data"
+    },
+    {
+      "id": "btcbox",
+      "reason": "No price data"
+    },
+    {
+      "id": "bybit",
+      "reason": "No price data"
+    },
+    {
+      "id": "coinbaseinternational",
+      "reason": "No price data"
+    },
+    {
+      "id": "coincheck",
+      "reason": "No price data"
+    },
+    {
+      "id": "coinmate",
+      "reason": "No price data"
+    },
+    {
+      "id": "coinone",
+      "reason": "No price data"
+    },
+    {
+      "id": "coinspot",
+      "reason": "No price data"
+    },
+    {
+      "id": "defx",
+      "reason": "No price data"
+    },
+    {
+      "id": "derive",
+      "reason": "No price data"
+    },
+    {
+      "id": "hibachi",
+      "reason": "No price data"
+    },
+    {
+      "id": "htx",
+      "reason": "No price data"
+    },
+    {
+      "id": "huobi",
+      "reason": "No price data"
+    },
+    {
+      "id": "hyperliquid",
+      "reason": "No price data"
+    },
+    {
+      "id": "krakenfutures",
+      "reason": "No price data"
+    },
+    {
+      "id": "kucoinfutures",
+      "reason": "No price data"
+    },
+    {
+      "id": "mercado",
+      "reason": "No price data"
+    },
+    {
+      "id": "modetrade",
+      "reason": "No price data"
+    },
+    {
+      "id": "onetrading",
+      "reason": "No price data"
+    },
+    {
+      "id": "oxfun",
+      "reason": "No price data"
+    },
+    {
+      "id": "paradex",
+      "reason": "No price data"
+    },
+    {
+      "id": "paymium",
+      "reason": "No price data"
+    },
+    {
+      "id": "timex",
+      "reason": "'>' not supported between inst"
+    },
+    {
+      "id": "tokocrypto",
+      "reason": "No price data"
+    },
+    {
+      "id": "wavesexchange",
+      "reason": "No price data"
+    },
+    {
+      "id": "woo",
+      "reason": "No price data"
+    },
+    {
+      "id": "woofipro",
+      "reason": "No price data"
+    },
+    {
+      "id": "zaif",
+      "reason": "No price data"
+    }
+  ]
+}

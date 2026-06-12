@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Support Reply</title>
+</head>
+<body style="margin: 0; padding: 20px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);">
+    <div style="max-width: 600px; margin: 0 auto; background: linear-gradient(135deg, rgba(30, 41, 59, 0.95) 0%, rgba(51, 65, 85, 0.9) 100%); border-radius: 20px; border: 2px solid rgba(250, 204, 21, 0.3); box-shadow: 0 0 40px rgba(250, 204, 21, 0.2); overflow: hidden;">
+        
+        <!-- Header -->
+        <div style="background: linear-gradient(135deg, rgba(15, 23, 42, 0.98) 0%, rgba(30, 41, 59, 0.95) 100%); padding: 32px; border-bottom: 1px solid rgba(250, 204, 21, 0.2); text-align: center;">
+            <h1 style="margin: 0 0 8px; font-size: 32px;">💬</h1>
+            <h2 style="margin: 0; font-size: 24px; font-weight: 700; background: linear-gradient(135deg, rgb(250, 204, 21) 0%, rgb(202, 138, 4) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">New Response to Your Ticket</h2>
+            <p style="margin: 8px 0 0; font-size: 14px; color: rgba(255,255,255,0.6);">Ticket #{{ticket_id}}</p>
+        </div>
+
+        <!-- Content -->
+        <div style="padding: 32px;">
+            <p style="margin: 0 0 16px; font-size: 16px; color: white; font-weight: 600;">Hi {{to_name}},</p>
+            
+            <p style="margin: 0 0 24px; font-size: 14px; color: rgba(255,255,255,0.7); line-height: 1.6;">
+                {{from_name}} from our support team has replied to your ticket:
+            </p>
+
+            <div style="background: rgba(15, 23, 42, 0.6); border: 1px solid rgba(250, 204, 21, 0.2); border-radius: 12px; padding: 20px; margin-bottom: 24px;">
+                <p style="margin: 0; font-size: 14px; color: rgba(255,255,255,0.9); line-height: 1.7; white-space: pre-wrap;">{{reply_message}}</p>
+            </div>
+
+            <div style="background: linear-gradient(135deg, rgba(59, 130, 246, 0.1) 0%, rgba(147, 51, 234, 0.1) 100%); border: 1px solid rgba(59, 130, 246, 0.3); border-radius: 12px; padding: 20px; margin-bottom: 24px;">
+                <p style="margin: 0; font-size: 13px; color: rgba(255,255,255,0.8); line-height: 1.6;">
+                    💡 <strong>Quick Reply:</strong> Simply reply to this email and your response will be added to the ticket thread automatically!
+                </p>
+            </div>
+
+            <div style="text-align: center;">
+                <a href="{{ticket_url}}" style="display: inline-block; background: linear-gradient(135deg, rgb(250, 204, 21) 0%, rgb(202, 138, 4) 100%); color: #0f172a; text-decoration: none; padding: 14px 32px; border-radius: 10px; font-weight: 700; font-size: 15px; box-shadow: 0 8px 24px -8px rgba(250, 204, 21, 0.6);">
+                    View Full Conversation →
+                </a>
+            </div>
+
+            <div style="margin-top: 32px; padding-top: 24px; border-top: 1px solid rgba(255,255,255,0.1); text-align: center;">
+                <p style="margin: 0; font-size: 14px; color: rgba(255,255,255,0.6);">
+                    Thanks for being part of the Interchained community! 🌟
+                </p>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div style="background: rgba(15, 23, 42, 0.8); padding: 24px; text-align: center; border-top: 1px solid rgba(250, 204, 21, 0.2);">
+            <p style="margin: 0; font-size: 12px; color: rgba(255,255,255,0.5);">
+                <strong style="background: linear-gradient(135deg, rgb(250, 204, 21) 0%, rgb(202, 138, 4) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Interchained Support Team</strong>
+            </p>
+        </div>
+    </div>
+</body>
+</html>

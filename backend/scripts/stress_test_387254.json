@@ -1,0 +1,838 @@
+{
+  "backers": {
+    "st387254_001": {
+      "username": "st387254_001",
+      "email": "st387254_001@iFUND.test",
+      "password": "StressTest387254001!",
+      "display_name": "Victor Armstrong",
+      "token": null,
+      "existed": true
+    },
+    "st387254_002": {
+      "username": "st387254_002",
+      "email": "st387254_002@iFUND.test",
+      "password": "StressTest387254002!",
+      "display_name": "Vera Powell",
+      "token": null,
+      "existed": true
+    },
+    "st387254_003": {
+      "username": "st387254_003",
+      "email": "st387254_003@iFUND.test",
+      "password": "StressTest387254003!",
+      "display_name": "Lance Hoskinson",
+      "token": null,
+      "existed": true
+    },
+    "st387254_004": {
+      "username": "st387254_004",
+      "email": "st387254_004@iFUND.test",
+      "password": "StressTest387254004!",
+      "display_name": "Ruby Andre",
+      "token": null,
+      "existed": true
+    },
+    "st387254_005": {
+      "username": "st387254_005",
+      "email": "st387254_005@iFUND.test",
+      "password": "StressTest387254005!",
+      "display_name": "Gina Hoskinson",
+      "token": null,
+      "existed": true
+    },
+    "st387254_006": {
+      "username": "st387254_006",
+      "email": "st387254_006@iFUND.test",
+      "password": "StressTest387254006!",
+      "display_name": "Ruby Winklevoss",
+      "token": null,
+      "existed": true
+    },
+    "st387254_007": {
+      "username": "st387254_007",
+      "email": "st387254_007@iFUND.test",
+      "password": "StressTest387254007!",
+      "display_name": "Ora Wu",
+      "token": null,
+      "existed": true
+    },
+    "st387254_008": {
+      "username": "st387254_008",
+      "email": "st387254_008@iFUND.test",
+      "password": "StressTest387254008!",
+      "display_name": "Peter Buterin",
+      "token": null,
+      "existed": true
+    },
+    "st387254_009": {
+      "username": "st387254_009",
+      "email": "st387254_009@iFUND.test",
+      "password": "StressTest387254009!",
+      "display_name": "Finn Wood",
+      "token": null,
+      "existed": true
+    },
+    "st387254_010": {
+      "username": "st387254_010",
+      "email": "st387254_010@iFUND.test",
+      "password": "StressTest387254010!",
+      "display_name": "Vera Dorsey",
+      "token": null,
+      "existed": true
+    },
+    "st387254_011": {
+      "username": "st387254_011",
+      "email": "st387254_011@iFUND.test",
+      "password": "StressTest387254011!",
+      "display_name": "Xavier Andre",
+      "token": null,
+      "existed": true
+    },
+    "st387254_012": {
+      "username": "st387254_012",
+      "email": "st387254_012@iFUND.test",
+      "password": "StressTest387254012!",
+      "display_name": "Paul Sun",
+      "token": null,
+      "existed": true
+    },
+    "st387254_013": {
+      "username": "st387254_013",
+      "email": "st387254_013@iFUND.test",
+      "password": "StressTest387254013!",
+      "display_name": "Victor Silbert",
+      "token": null,
+      "existed": true
+    },
+    "st387254_014": {
+      "username": "st387254_014",
+      "email": "st387254_014@iFUND.test",
+      "password": "StressTest387254014!",
+      "display_name": "Jack Novogratz",
+      "token": null,
+      "existed": true
+    },
+    "st387254_015": {
+      "username": "st387254_015",
+      "email": "st387254_015@iFUND.test",
+      "password": "StressTest387254015!",
+      "display_name": "Jack Hayden",
+      "token": null,
+      "existed": true
+    },
+    "st387254_016": {
+      "username": "st387254_016",
+      "email": "st387254_016@iFUND.test",
+      "password": "StressTest387254016!",
+      "display_name": "Tara Hayden",
+      "token": null,
+      "existed": true
+    },
+    "st387254_017": {
+      "username": "st387254_017",
+      "email": "st387254_017@iFUND.test",
+      "password": "StressTest387254017!",
+      "display_name": "Kate Davies",
+      "token": null,
+      "existed": true
+    },
+    "st387254_018": {
+      "username": "st387254_018",
+      "email": "st387254_018@iFUND.test",
+      "password": "StressTest387254018!",
+      "display_name": "Henry Larsen",
+      "token": null,
+      "existed": true
+    },
+    "st387254_019": {
+      "username": "st387254_019",
+      "email": "st387254_019@iFUND.test",
+      "password": "StressTest387254019!",
+      "display_name": "Ivy Silbert",
+      "token": null,
+      "existed": true
+    },
+    "st387254_020": {
+      "username": "st387254_020",
+      "email": "st387254_020@iFUND.test",
+      "password": "StressTest387254020!",
+      "display_name": "Tina Kwon",
+      "token": null,
+      "existed": true
+    },
+    "st387254_021": {
+      "username": "st387254_021",
+      "email": "st387254_021@iFUND.test",
+      "password": "StressTest387254021!",
+      "display_name": "Maya Silbert",
+      "token": null,
+      "existed": true
+    },
+    "st387254_022": {
+      "username": "st387254_022",
+      "email": "st387254_022@iFUND.test",
+      "password": "StressTest387254022!",
+      "display_name": "Jack Branson",
+      "token": null,
+      "existed": true
+    },
+    "st387254_023": {
+      "username": "st387254_023",
+      "email": "st387254_023@iFUND.test",
+      "password": "StressTest387254023!",
+      "display_name": "Kate Silbert",
+      "token": null,
+      "existed": true
+    },
+    "st387254_024": {
+      "username": "st387254_024",
+      "email": "st387254_024@iFUND.test",
+      "password": "StressTest387254024!",
+      "display_name": "Kate McCaleb",
+      "token": null,
+      "existed": true
+    },
+    "st387254_025": {
+      "username": "st387254_025",
+      "email": "st387254_025@iFUND.test",
+      "password": "StressTest387254025!",
+      "display_name": "Diana Draper",
+      "token": null,
+      "existed": true
+    },
+    "st387254_026": {
+      "username": "st387254_026",
+      "email": "st387254_026@iFUND.test",
+      "password": "StressTest387254026!",
+      "display_name": "Mia Winklevoss",
+      "token": null,
+      "existed": true
+    },
+    "st387254_027": {
+      "username": "st387254_027",
+      "email": "st387254_027@iFUND.test",
+      "password": "StressTest387254027!",
+      "display_name": "Rae Kwon",
+      "token": null,
+      "existed": true
+    },
+    "st387254_028": {
+      "username": "st387254_028",
+      "email": "st387254_028@iFUND.test",
+      "password": "StressTest387254028!",
+      "display_name": "Gina Wood",
+      "token": null,
+      "existed": true
+    },
+    "st387254_029": {
+      "username": "st387254_029",
+      "email": "st387254_029@iFUND.test",
+      "password": "StressTest387254029!",
+      "display_name": "Elena Branson",
+      "token": null,
+      "existed": true
+    },
+    "st387254_030": {
+      "username": "st387254_030",
+      "email": "st387254_030@iFUND.test",
+      "password": "StressTest387254030!",
+      "display_name": "Aria Buterin",
+      "token": null,
+      "existed": true
+    },
+    "st387254_031": {
+      "username": "st387254_031",
+      "email": "st387254_031@iFUND.test",
+      "password": "StressTest387254031!",
+      "display_name": "Yara Lee",
+      "token": null,
+      "existed": true
+    },
+    "st387254_032": {
+      "username": "st387254_032",
+      "email": "st387254_032@iFUND.test",
+      "password": "StressTest387254032!",
+      "display_name": "Quinn Sun",
+      "token": null,
+      "existed": true
+    },
+    "st387254_033": {
+      "username": "st387254_033",
+      "email": "st387254_033@iFUND.test",
+      "password": "StressTest387254033!",
+      "display_name": "Blake Novogratz",
+      "token": null,
+      "existed": true
+    },
+    "st387254_034": {
+      "username": "st387254_034",
+      "email": "st387254_034@iFUND.test",
+      "password": "StressTest387254034!",
+      "display_name": "Vera Davies",
+      "token": null,
+      "existed": true
+    },
+    "st387254_035": {
+      "username": "st387254_035",
+      "email": "st387254_035@iFUND.test",
+      "password": "StressTest387254035!",
+      "display_name": "Uma Armstrong",
+      "token": null,
+      "existed": true
+    },
+    "st387254_036": {
+      "username": "st387254_036",
+      "email": "st387254_036@iFUND.test",
+      "password": "StressTest387254036!",
+      "display_name": "Quinn Novogratz",
+      "token": null,
+      "existed": true
+    },
+    "st387254_037": {
+      "username": "st387254_037",
+      "email": "st387254_037@iFUND.test",
+      "password": "StressTest387254037!",
+      "display_name": "Derek Zhao",
+      "token": null,
+      "existed": true
+    },
+    "st387254_038": {
+      "username": "st387254_038",
+      "email": "st387254_038@iFUND.test",
+      "password": "StressTest387254038!",
+      "display_name": "Eve Novogratz",
+      "token": null,
+      "existed": true
+    },
+    "st387254_039": {
+      "username": "st387254_039",
+      "email": "st387254_039@iFUND.test",
+      "password": "StressTest387254039!",
+      "display_name": "Hugo Hayden",
+      "token": null,
+      "existed": true
+    },
+    "st387254_040": {
+      "username": "st387254_040",
+      "email": "st387254_040@iFUND.test",
+      "password": "StressTest387254040!",
+      "display_name": "Gina Silbert",
+      "token": null,
+      "existed": true
+    },
+    "st387254_041": {
+      "username": "st387254_041",
+      "email": "st387254_041@iFUND.test",
+      "password": "StressTest387254041!",
+      "display_name": "Rae Kwon",
+      "token": null,
+      "existed": true
+    },
+    "st387254_042": {
+      "username": "st387254_042",
+      "email": "st387254_042@iFUND.test",
+      "password": "StressTest387254042!",
+      "display_name": "Eve Powell",
+      "token": null,
+      "existed": true
+    },
+    "st387254_043": {
+      "username": "st387254_043",
+      "email": "st387254_043@iFUND.test",
+      "password": "StressTest387254043!",
+      "display_name": "Charlie Armstrong",
+      "token": null,
+      "existed": true
+    },
+    "st387254_044": {
+      "username": "st387254_044",
+      "email": "st387254_044@iFUND.test",
+      "password": "StressTest387254044!",
+      "display_name": "Quinn Hayden",
+      "token": null,
+      "existed": true
+    },
+    "st387254_045": {
+      "username": "st387254_045",
+      "email": "st387254_045@iFUND.test",
+      "password": "StressTest387254045!",
+      "display_name": "Cleo Armstrong",
+      "token": null,
+      "existed": true
+    },
+    "st387254_046": {
+      "username": "st387254_046",
+      "email": "st387254_046@iFUND.test",
+      "password": "StressTest387254046!",
+      "display_name": "Alice Wu",
+      "token": null,
+      "existed": true
+    },
+    "st387254_047": {
+      "username": "st387254_047",
+      "email": "st387254_047@iFUND.test",
+      "password": "StressTest387254047!",
+      "display_name": "Victor Saylor",
+      "token": null,
+      "existed": true
+    },
+    "st387254_048": {
+      "username": "st387254_048",
+      "email": "st387254_048@iFUND.test",
+      "password": "StressTest387254048!",
+      "display_name": "Xena Hayden",
+      "token": null,
+      "existed": true
+    },
+    "st387254_049": {
+      "username": "st387254_049",
+      "email": "st387254_049@iFUND.test",
+      "password": "StressTest387254049!",
+      "display_name": "Sam Lee",
+      "token": null,
+      "existed": true
+    },
+    "st387254_050": {
+      "username": "st387254_050",
+      "email": "st387254_050@iFUND.test",
+      "password": "StressTest387254050!",
+      "display_name": "Yara Zhu",
+      "token": null,
+      "existed": true
+    },
+    "st387254_051": {
+      "username": "st387254_051",
+      "email": "st387254_051@iFUND.test",
+      "password": "StressTest387254051!",
+      "display_name": "Finn Winklevoss",
+      "token": null,
+      "existed": true
+    },
+    "st387254_052": {
+      "username": "st387254_052",
+      "email": "st387254_052@iFUND.test",
+      "password": "StressTest387254052!",
+      "display_name": "Peter Saylor",
+      "token": null,
+      "existed": true
+    },
+    "st387254_053": {
+      "username": "st387254_053",
+      "email": "st387254_053@iFUND.test",
+      "password": "StressTest387254053!",
+      "display_name": "Grace Saylor",
+      "token": null,
+      "existed": true
+    },
+    "st387254_054": {
+      "username": "st387254_054",
+      "email": "st387254_054@iFUND.test",
+      "password": "StressTest387254054!",
+      "display_name": "Kate Lee",
+      "token": null,
+      "existed": true
+    },
+    "st387254_055": {
+      "username": "st387254_055",
+      "email": "st387254_055@iFUND.test",
+      "password": "StressTest387254055!",
+      "display_name": "Victor Kwon",
+      "token": null,
+      "existed": true
+    },
+    "st387254_056": {
+      "username": "st387254_056",
+      "email": "st387254_056@iFUND.test",
+      "password": "StressTest387254056!",
+      "display_name": "Olivia Wood",
+      "token": null,
+      "existed": true
+    },
+    "st387254_057": {
+      "username": "st387254_057",
+      "email": "st387254_057@iFUND.test",
+      "password": "StressTest387254057!",
+      "display_name": "Sean Sun",
+      "token": null,
+      "existed": true
+    },
+    "st387254_058": {
+      "username": "st387254_058",
+      "email": "st387254_058@iFUND.test",
+      "password": "StressTest387254058!",
+      "display_name": "Kira Hayden",
+      "token": null,
+      "existed": true
+    },
+    "st387254_059": {
+      "username": "st387254_059",
+      "email": "st387254_059@iFUND.test",
+      "password": "StressTest387254059!",
+      "display_name": "Hugo Saylor",
+      "token": null,
+      "existed": true
+    },
+    "st387254_060": {
+      "username": "st387254_060",
+      "email": "st387254_060@iFUND.test",
+      "password": "StressTest387254060!",
+      "display_name": "Derek Silbert",
+      "token": null,
+      "existed": true
+    },
+    "st387254_061": {
+      "username": "st387254_061",
+      "email": "st387254_061@iFUND.test",
+      "password": "StressTest387254061!",
+      "display_name": "Xena Lee",
+      "token": null,
+      "existed": true
+    },
+    "st387254_062": {
+      "username": "st387254_062",
+      "email": "st387254_062@iFUND.test",
+      "password": "StressTest387254062!",
+      "display_name": "Olivia Andre",
+      "token": null,
+      "existed": true
+    },
+    "st387254_063": {
+      "username": "st387254_063",
+      "email": "st387254_063@iFUND.test",
+      "password": "StressTest387254063!",
+      "display_name": "Zack Kwon",
+      "token": null,
+      "existed": true
+    },
+    "st387254_064": {
+      "username": "st387254_064",
+      "email": "st387254_064@iFUND.test",
+      "password": "StressTest387254064!",
+      "display_name": "Bob Dorsey",
+      "token": null,
+      "existed": true
+    },
+    "st387254_065": {
+      "username": "st387254_065",
+      "email": "st387254_065@iFUND.test",
+      "password": "StressTest387254065!",
+      "display_name": "Aria Hayden",
+      "token": null,
+      "existed": true
+    },
+    "st387254_066": {
+      "username": "st387254_066",
+      "email": "st387254_066@iFUND.test",
+      "password": "StressTest387254066!",
+      "display_name": "Finn Armstrong",
+      "token": null,
+      "existed": true
+    },
+    "st387254_067": {
+      "username": "st387254_067",
+      "email": "st387254_067@iFUND.test",
+      "password": "StressTest387254067!",
+      "display_name": "Sean Buterin",
+      "token": null,
+      "existed": true
+    },
+    "st387254_068": {
+      "username": "st387254_068",
+      "email": "st387254_068@iFUND.test",
+      "password": "StressTest387254068!",
+      "display_name": "Zack Nakamoto",
+      "token": null,
+      "existed": true
+    },
+    "st387254_069": {
+      "username": "st387254_069",
+      "email": "st387254_069@iFUND.test",
+      "password": "StressTest387254069!",
+      "display_name": "Mia Hoskinson",
+      "token": null,
+      "existed": true
+    },
+    "st387254_070": {
+      "username": "st387254_070",
+      "email": "st387254_070@iFUND.test",
+      "password": "StressTest387254070!",
+      "display_name": "Xena Branson",
+      "token": null,
+      "existed": true
+    },
+    "st387254_071": {
+      "username": "st387254_071",
+      "email": "st387254_071@iFUND.test",
+      "password": "StressTest387254071!",
+      "display_name": "Wade Cuban",
+      "token": null,
+      "existed": true
+    },
+    "st387254_072": {
+      "username": "st387254_072",
+      "email": "st387254_072@iFUND.test",
+      "password": "StressTest387254072!",
+      "display_name": "Vera Nakamoto",
+      "token": null,
+      "existed": true
+    },
+    "st387254_073": {
+      "username": "st387254_073",
+      "email": "st387254_073@iFUND.test",
+      "password": "StressTest387254073!",
+      "display_name": "Uma Lee",
+      "token": null,
+      "existed": true
+    },
+    "st387254_074": {
+      "username": "st387254_074",
+      "email": "st387254_074@iFUND.test",
+      "password": "StressTest387254074!",
+      "display_name": "Frank Nakamoto",
+      "token": null,
+      "existed": true
+    },
+    "st387254_075": {
+      "username": "st387254_075",
+      "email": "st387254_075@iFUND.test",
+      "password": "StressTest387254075!",
+      "display_name": "Bob Davies",
+      "token": null,
+      "existed": true
+    },
+    "st387254_076": {
+      "username": "st387254_076",
+      "email": "st387254_076@iFUND.test",
+      "password": "StressTest387254076!",
+      "display_name": "Alice Larsen",
+      "token": null,
+      "existed": true
+    },
+    "st387254_077": {
+      "username": "st387254_077",
+      "email": "st387254_077@iFUND.test",
+      "password": "StressTest387254077!",
+      "display_name": "Vera Davies",
+      "token": null,
+      "existed": true
+    },
+    "st387254_078": {
+      "username": "st387254_078",
+      "email": "st387254_078@iFUND.test",
+      "password": "StressTest387254078!",
+      "display_name": "Wendy Hayden",
+      "token": null,
+      "existed": true
+    },
+    "st387254_079": {
+      "username": "st387254_079",
+      "email": "st387254_079@iFUND.test",
+      "password": "StressTest387254079!",
+      "display_name": "Hugo Kwon",
+      "token": null,
+      "existed": true
+    },
+    "st387254_080": {
+      "username": "st387254_080",
+      "email": "st387254_080@iFUND.test",
+      "password": "StressTest387254080!",
+      "display_name": "Quinn Lee",
+      "token": null,
+      "existed": true
+    },
+    "st387254_081": {
+      "username": "st387254_081",
+      "email": "st387254_081@iFUND.test",
+      "password": "StressTest387254081!",
+      "display_name": "Cleo Kwon",
+      "token": null,
+      "existed": true
+    },
+    "st387254_082": {
+      "username": "st387254_082",
+      "email": "st387254_082@iFUND.test",
+      "password": "StressTest387254082!",
+      "display_name": "Paul Cuban",
+      "token": null,
+      "existed": true
+    },
+    "st387254_083": {
+      "username": "st387254_083",
+      "email": "st387254_083@iFUND.test",
+      "password": "StressTest387254083!",
+      "display_name": "Gina Hayden",
+      "token": null,
+      "existed": true
+    },
+    "st387254_084": {
+      "username": "st387254_084",
+      "email": "st387254_084@iFUND.test",
+      "password": "StressTest387254084!",
+      "display_name": "Aria Branson",
+      "token": null,
+      "existed": true
+    },
+    "st387254_085": {
+      "username": "st387254_085",
+      "email": "st387254_085@iFUND.test",
+      "password": "StressTest387254085!",
+      "display_name": "Ora Andre",
+      "token": null,
+      "existed": true
+    },
+    "st387254_086": {
+      "username": "st387254_086",
+      "email": "st387254_086@iFUND.test",
+      "password": "StressTest387254086!",
+      "display_name": "Lance Sun",
+      "token": null,
+      "existed": true
+    },
+    "st387254_087": {
+      "username": "st387254_087",
+      "email": "st387254_087@iFUND.test",
+      "password": "StressTest387254087!",
+      "display_name": "Grace Musk",
+      "token": null,
+      "existed": true
+    },
+    "st387254_088": {
+      "username": "st387254_088",
+      "email": "st387254_088@iFUND.test",
+      "password": "StressTest387254088!",
+      "display_name": "Wade McCaleb",
+      "token": null,
+      "existed": true
+    },
+    "st387254_089": {
+      "username": "st387254_089",
+      "email": "st387254_089@iFUND.test",
+      "password": "StressTest387254089!",
+      "display_name": "Diana Musk",
+      "token": null,
+      "existed": true
+    },
+    "st387254_090": {
+      "username": "st387254_090",
+      "email": "st387254_090@iFUND.test",
+      "password": "StressTest387254090!",
+      "display_name": "Henry Zhu",
+      "token": null,
+      "existed": true
+    },
+    "st387254_091": {
+      "username": "st387254_091",
+      "email": "st387254_091@iFUND.test",
+      "password": "StressTest387254091!",
+      "display_name": "Wendy Saylor",
+      "token": null,
+      "existed": true
+    },
+    "st387254_092": {
+      "username": "st387254_092",
+      "email": "st387254_092@iFUND.test",
+      "password": "StressTest387254092!",
+      "display_name": "Sean Andre",
+      "token": null,
+      "existed": true
+    },
+    "st387254_093": {
+      "username": "st387254_093",
+      "email": "st387254_093@iFUND.test",
+      "password": "StressTest387254093!",
+      "display_name": "Paul Draper",
+      "token": null,
+      "existed": true
+    },
+    "st387254_094": {
+      "username": "st387254_094",
+      "email": "st387254_094@iFUND.test",
+      "password": "StressTest387254094!",
+      "display_name": "Cleo Wu",
+      "token": null,
+      "existed": true
+    },
+    "st387254_095": {
+      "username": "st387254_095",
+      "email": "st387254_095@iFUND.test",
+      "password": "StressTest387254095!",
+      "display_name": "Quinn Dorsey",
+      "token": null,
+      "existed": true
+    },
+    "st387254_096": {
+      "username": "st387254_096",
+      "email": "st387254_096@iFUND.test",
+      "password": "StressTest387254096!",
+      "display_name": "Quinn Kwon",
+      "token": null,
+      "existed": true
+    },
+    "st387254_097": {
+      "username": "st387254_097",
+      "email": "st387254_097@iFUND.test",
+      "password": "StressTest387254097!",
+      "display_name": "Yara Novogratz",
+      "token": null,
+      "existed": true
+    },
+    "st387254_098": {
+      "username": "st387254_098",
+      "email": "st387254_098@iFUND.test",
+      "password": "StressTest387254098!",
+      "display_name": "Diana Larsen",
+      "token": null,
+      "existed": true
+    },
+    "st387254_099": {
+      "username": "st387254_099",
+      "email": "st387254_099@iFUND.test",
+      "password": "StressTest387254099!",
+      "display_name": "Gina Musk",
+      "token": null,
+      "existed": true
+    },
+    "st387254_100": {
+      "username": "st387254_100",
+      "email": "st387254_100@iFUND.test",
+      "password": "StressTest387254100!",
+      "display_name": "Mia Zhao",
+      "token": null,
+      "existed": true
+    }
+  },
+  "projects": {
+    "itc-stress-387254-1": {
+      "success": true,
+      "project_id": "807f8052-b7a4-49b5-b066-ee8249673715",
+      "status": "upcoming",
+      "listing_deposit": 100.0,
+      "listing_deposit_currency": "iUSD",
+      "message": "Project created successfully! $100.00 iUSD listing deposit deducted. This will be refunded when your project reaches soft cap and finalizes."
+    },
+    "itc-stress-387254-2": {
+      "success": true,
+      "project_id": "525f9378-6cd5-4fe2-ae2e-cca87ff15326",
+      "status": "upcoming",
+      "listing_deposit": 100.0,
+      "listing_deposit_currency": "iUSD",
+      "message": "Project created successfully! $100.00 iUSD listing deposit deducted. This will be refunded when your project reaches soft cap and finalizes."
+    },
+    "itc-stress-387254-3": {
+      "success": true,
+      "project_id": "78d4df1b-12f3-4831-9797-6102f22d7948",
+      "status": "upcoming",
+      "listing_deposit": 100.0,
+      "listing_deposit_currency": "iUSD",
+      "message": "Project created successfully! $100.00 iUSD listing deposit deducted. This will be refunded when your project reaches soft cap and finalizes."
+    },
+    "itc-stress-387254-4": {
+      "success": true,
+      "project_id": "7eef94c8-eb82-4601-ba36-0a8b98889823",
+      "status": "upcoming",
+      "listing_deposit": 100.0,
+      "listing_deposit_currency": "iUSD",
+      "message": "Project created successfully! $100.00 iUSD listing deposit deducted. This will be refunded when your project reaches soft cap and finalizes."
+    }
+  }
+}

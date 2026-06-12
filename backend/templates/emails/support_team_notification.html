@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>New Support Ticket</title>
+</head>
+<body style="margin: 0; padding: 20px; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #f5f5f5;">
+    <div style="max-width: 600px; margin: 0 auto; background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 12px rgba(0,0,0,0.1);">
+        
+        <!-- Header -->
+        <div style="background: linear-gradient(135deg, #ef4444 0%, #dc2626 100%); padding: 24px; text-align: center;">
+            <h1 style="margin: 0; color: white; font-size: 24px; font-weight: 700;">🎫 New Support Ticket</h1>
+            <p style="margin: 8px 0 0; color: rgba(255,255,255,0.9); font-size: 14px;">Priority: <strong>{{priority}}</strong></p>
+        </div>
+
+        <!-- Content -->
+        <div style="padding: 32px;">
+            <div style="background: #f9fafb; border-left: 4px solid #3b82f6; padding: 16px; margin-bottom: 24px; border-radius: 4px;">
+                <p style="margin: 0 0 8px; font-size: 12px; color: #6b7280; font-weight: 600;">TICKET ID</p>
+                <p style="margin: 0; font-size: 16px; color: #111827; font-family: monospace; font-weight: 700;">{{ticket_id}}</p>
+            </div>
+
+            <div style="margin-bottom: 20px;">
+                <p style="margin: 0 0 4px; font-size: 12px; color: #6b7280; font-weight: 600;">FROM</p>
+                <p style="margin: 0; font-size: 16px; color: #111827; font-weight: 600;">{{name}}</p>
+                <p style="margin: 4px 0 0; font-size: 14px; color: #6b7280;">{{email}}</p>
+            </div>
+
+            <div style="margin-bottom: 20px;">
+                <p style="margin: 0 0 8px; font-size: 12px; color: #6b7280; font-weight: 600;">SUBJECT</p>
+                <p style="margin: 0; font-size: 16px; color: #111827; font-weight: 600;">{{subject}}</p>
+            </div>
+
+            <div style="margin-bottom: 24px;">
+                <p style="margin: 0 0 8px; font-size: 12px; color: #6b7280; font-weight: 600;">MESSAGE</p>
+                <div style="background: #f9fafb; padding: 16px; border-radius: 8px; border: 1px solid #e5e7eb;">
+                    <p style="margin: 0; font-size: 14px; color: #374151; line-height: 1.6; white-space: pre-wrap;">{{message}}</p>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 32px;">
+                <a href="{{admin_url}}" style="display: inline-block; background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%); color: white; text-decoration: none; padding: 14px 32px; border-radius: 8px; font-weight: 700; font-size: 15px;">
+                    View & Reply in Admin Panel →
+                </a>
+            </div>
+
+            <div style="margin-top: 24px; padding: 16px; background: #fef3c7; border-radius: 8px; border: 1px solid #fbbf24;">
+                <p style="margin: 0; font-size: 13px; color: #92400e;">
+                    💡 <strong>Tip:</strong> Reply to this email and it will be threaded with the ticket conversation.
+                </p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

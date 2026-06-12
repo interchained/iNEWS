@@ -1,0 +1,18 @@
+💬 NEW RESPONSE TO YOUR TICKET
+
+Hi {{to_name}},
+
+{{from_name}} from our support team has replied to your ticket #{{ticket_id}}:
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+{{reply_message}}
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 Quick Reply: Simply reply to this email and your response will be added to the ticket thread automatically!
+
+View full conversation: {{ticket_url}}
+
+Thanks for being part of the Interchained community! 🌟
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Interchained Support Team

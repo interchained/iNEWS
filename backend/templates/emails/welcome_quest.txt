@@ -1,0 +1,63 @@
+████████████████████████████████████████████████████████████████████
+█                     iNEWS TERMINAL                              █
+████████████████████████████████████████████████████████████████████
+
+SYSTEM MESSAGE :: ACCOUNT ACTIVATED
+═══════════════════════════════════════════════════════════════════
+
+> WELCOME, {{username}}
+
+CONNECTION ESTABLISHED.
+
+Your iNEWS account has been successfully activated. You now have 
+access to the decentralized creator economy platform powered by 
+real-time market intelligence.
+
+We've prepared an exclusive welcome bonus to help you get started 
+on your journey.
+
+───────────────────────────────────────────────────────────────────
+🎁 WELCOME BONUS AVAILABLE
+───────────────────────────────────────────────────────────────────
+
+                         ${{bonus_amount}} USDx
+                         
+───────────────────────────────────────────────────────────────────
+
+📋 CLAIM YOUR BONUS - COMPLETE THE QUEST
+
+  ▸ Verify your social media accounts
+  ▸ Connect your web wallet
+  ▸ Engage with platform features
+  ▸ Explore premium capabilities
+
+───────────────────────────────────────────────────────────────────
+
+► START QUEST NOW:
+{{quest_url}}
+
+───────────────────────────────────────────────────────────────────
+
+WHAT'S INCLUDED:
+
+• Real-time market data from 65+ exchanges
+• AI-powered Oracle assistant
+• Premium content creation tools
+• Decentralized creator economy
+
+───────────────────────────────────────────────────────────────────
+
+> TERMINAL STATUS: ONLINE
+> NETWORK: SYNCHRONIZED
+> YOUR JOURNEY BEGINS NOW
+
+═══════════════════════════════════════════════════════════════════
+
+iNEWS - Interchained News & Markets Intelligence
+
+Questions? Visit https://inews.interchained.org
+Contact: dev@interchained.org
+
+This is an automated message from the iNEWS platform.
+
+████████████████████████████████████████████████████████████████████

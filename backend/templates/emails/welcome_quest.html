@@ -1,0 +1,329 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Welcome to iNEWS</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body {
+                font-family: "Courier New", monospace;
+                background: #000000;
+                color: #00ff41;
+                padding: 0;
+                margin: 0;
+            }
+
+            .terminal-container {
+                max-width: 700px;
+                margin: 0 auto;
+                background: linear-gradient(135deg, #0a0a0a 0%, #1a1a2e 100%);
+                border: 2px solid #00ff41;
+                box-shadow: 0 0 30px rgba(0, 255, 65, 0.3);
+            }
+
+            .terminal-header {
+                background: linear-gradient(135deg, #00ff41 0%, #00cc33 100%);
+                color: #000;
+                padding: 20px;
+                text-align: center;
+                border-bottom: 2px solid #00ff41;
+            }
+
+            .terminal-header h1 {
+                font-size: 24px;
+                font-weight: bold;
+                text-transform: uppercase;
+                letter-spacing: 2px;
+                margin: 0;
+            }
+
+            .terminal-subheader {
+                background: #0d0d0d;
+                border-bottom: 1px solid #00ff41;
+                padding: 15px 20px;
+            }
+
+            .terminal-subheader .timestamp {
+                color: #00ff41;
+                font-size: 12px;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+            }
+
+            .terminal-body {
+                padding: 30px 20px;
+                background: #000000;
+            }
+
+            .greeting {
+                color: #00ff41;
+                font-size: 18px;
+                margin-bottom: 20px;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+            }
+
+            .message-block {
+                background: #0a0a0a;
+                border-left: 4px solid #00ff41;
+                padding: 20px;
+                margin: 20px 0;
+                line-height: 1.6;
+            }
+
+            .message-block p {
+                color: #cccccc;
+                margin-bottom: 15px;
+                font-size: 14px;
+            }
+
+            .bonus-box {
+                background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+                border: 2px solid #00ff41;
+                padding: 25px;
+                margin: 30px 0;
+                text-align: center;
+                box-shadow: 0 0 20px rgba(0, 255, 65, 0.2);
+            }
+
+            .bonus-label {
+                color: #00ff41;
+                font-size: 14px;
+                text-transform: uppercase;
+                letter-spacing: 2px;
+                margin-bottom: 10px;
+            }
+
+            .bonus-amount {
+                color: #00ff41;
+                font-size: 48px;
+                font-weight: bold;
+                margin: 15px 0;
+                text-shadow: 0 0 10px rgba(0, 255, 65, 0.5);
+            }
+
+            .bonus-currency {
+                color: #ffffff;
+                font-size: 16px;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+            }
+
+            .cta-button {
+                display: inline-block;
+                background: linear-gradient(135deg, #00ff41 0%, #00cc33 100%);
+                color: #000000;
+                padding: 15px 40px;
+                text-decoration: none;
+                font-size: 16px;
+                font-weight: bold;
+                text-transform: uppercase;
+                letter-spacing: 2px;
+                border-radius: 0;
+                margin: 20px 0;
+                box-shadow: 0 0 15px rgba(0, 255, 65, 0.4);
+                transition: all 0.3s ease;
+            }
+
+            .cta-button:hover {
+                background: linear-gradient(135deg, #00cc33 0%, #00ff41 100%);
+                box-shadow: 0 0 25px rgba(0, 255, 65, 0.6);
+            }
+
+            .quest-list {
+                background: #0a0a0a;
+                border: 1px solid #00ff41;
+                padding: 20px;
+                margin: 20px 0;
+            }
+
+            .quest-list h3 {
+                color: #00ff41;
+                font-size: 16px;
+                margin-bottom: 15px;
+                text-transform: uppercase;
+                letter-spacing: 1px;
+            }
+
+            .quest-item {
+                color: #cccccc;
+                padding: 10px 0;
+                border-bottom: 1px solid #1a1a1a;
+                display: flex;
+                align-items: center;
+            }
+
+            .quest-item:last-child {
+                border-bottom: none;
+            }
+
+            .quest-icon {
+                color: #00ff41;
+                margin-right: 10px;
+                font-weight: bold;
+            }
+
+            .terminal-footer {
+                background: #0d0d0d;
+                border-top: 2px solid #00ff41;
+                padding: 20px;
+                text-align: center;
+            }
+
+            .footer-text {
+                color: #666666;
+                font-size: 12px;
+                line-height: 1.6;
+            }
+
+            .footer-text a {
+                color: #00ff41;
+                text-decoration: none;
+            }
+
+            .footer-text a:hover {
+                text-decoration: underline;
+            }
+
+            @media (max-width: 600px) {
+                .terminal-header h1 {
+                    font-size: 18px;
+                }
+
+                .bonus-amount {
+                    font-size: 36px;
+                }
+
+                .cta-button {
+                    padding: 12px 30px;
+                    font-size: 14px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div class="terminal-container">
+            <!-- Header -->
+            <div class="terminal-header">
+                <h1>█ iNEWS TERMINAL █</h1>
+            </div>
+
+            <!-- Subheader -->
+            <div class="terminal-subheader">
+                <div class="timestamp">SYSTEM MESSAGE :: ACCOUNT ACTIVATED</div>
+            </div>
+
+            <!-- Body -->
+            <div class="terminal-body">
+                <div class="greeting">&gt; WELCOME, {{username}}</div>
+
+                <div class="message-block">
+                    <p>
+                        <strong style="color: #00ff41"
+                            >CONNECTION ESTABLISHED.</strong
+                        >
+                    </p>
+                    <p>
+                        Your iNEWS account has been successfully activated. You
+                        now have access to the decentralized creator economy
+                        platform powered by real-time market intelligence.
+                    </p>
+                    <p>
+                        We've prepared an exclusive welcome bonus to help you
+                        get started on your journey.
+                    </p>
+                </div>
+
+                <!-- Bonus Box -->
+                <div class="bonus-box">
+                    <div class="bonus-label">🎁 WELCOME BONUS AVAILABLE</div>
+                    <div class="bonus-amount">${{bonus_amount}}</div>
+                    <div class="bonus-currency">USDx Credit</div>
+                </div>
+
+                <!-- Quest Information -->
+                <div class="quest-list">
+                    <h3>📋 CLAIM YOUR BONUS - COMPLETE THE QUEST</h3>
+                    <div class="quest-item">
+                        <span class="quest-icon">▸</span>
+                        <span>Verify your social media accounts</span>
+                    </div>
+                    <div class="quest-item">
+                        <span class="quest-icon">▸</span>
+                        <span>Connect your web wallet</span>
+                    </div>
+                    <div class="quest-item">
+                        <span class="quest-icon">▸</span>
+                        <span>Engage with platform features</span>
+                    </div>
+                    <div class="quest-item">
+                        <span class="quest-icon">▸</span>
+                        <span>Explore premium capabilities</span>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin: 30px 0">
+                    <a href="{{quest_url}}" class="cta-button">
+                        ► START QUEST NOW
+                    </a>
+                </div>
+
+                <div class="message-block">
+                    <p>
+                        <strong style="color: #00ff41">WHAT'S INCLUDED:</strong>
+                    </p>
+                    <p>
+                        • Real-time market data from 65+ exchanges<br />
+                        • AI-powered Oracle assistant<br />
+                        • Premium content creation tools<br />
+                        • Decentralized creator economy
+                    </p>
+                </div>
+
+                <div class="message-block">
+                    <p
+                        style="
+                            color: #00ff41;
+                            font-size: 12px;
+                            text-transform: uppercase;
+                            letter-spacing: 1px;
+                        "
+                    >
+                        &gt; TERMINAL STATUS: ONLINE<br />
+                        &gt; NETWORK: SYNCHRONIZED<br />
+                        &gt; YOUR JOURNEY BEGINS NOW
+                    </p>
+                </div>
+            </div>
+
+            <!-- Footer -->
+            <div class="terminal-footer">
+                <div class="footer-text">
+                    <p>
+                        <strong
+                            >iNEWS - Interchained News & Markets
+                            Intelligence</strong
+                        >
+                    </p>
+                    <p style="margin-top: 10px">
+                        Questions? Visit
+                        <a href="https://inews.interchained.org"
+                            >inews.interchained.org</a
+                        >
+                        or contact dev@interchained.org
+                    </p>
+                    <p style="margin-top: 10px; color: #444444">
+                        This is an automated message from the iNEWS platform.
+                        Please do not reply to this email.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </body>
+</html>
